@@ -1,0 +1,15 @@
+{
+  "model_type": "RidgeRegression",
+  "stage": 2,
+  "task": "Context Turn Selection",
+  "metrics": {
+    "train_rmse": 0.025077115883180186,
+    "test_rmse": 0.028424895295436212,
+    "train_mae": 0.02003600390678835,
+    "test_mae": 0.02393355364930957,
+    "train_r2": 0.9699025093709265,
+    "test_r2": 0.9666196075183344,
+    "selection_f1": 1.0
+  },
+  "threshold": 0.3
+}

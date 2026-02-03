@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "strict_dataset": "taskmaster_50_strict",
+    "n_samples": 50,
+    "tower_model": "Unbabel/TowerBase-7B-v0.1",
+    "num_beams": 1,
+    "max_new_tokens": 80
+  },
+  "mean_scores": {
+    "no_context": 0.585014602075797,
+    "context_1": 0.5464903938160549,
+    "context_2": 0.5424731323890095,
+    "context_3": 0.5416861699014893,
+    "adaptive": 0.5510297091688735
+  },
+  "win_tie_loss_vs_context3": {
+    "wins": 24,
+    "ties": 15,
+    "losses": 11
+  }
+}

@@ -1,0 +1,33 @@
+# Adaptive Context Selection for Chat Translation
+# Python 3.10+ recommended
+
+# Core data science
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Machine learning
+scikit-learn>=1.3.0
+joblib>=1.3.0
+
+# Deep learning
+torch>=2.0.0
+transformers>=4.35.0
+
+# NLP
+sentence-transformers>=2.2.0
+spacy>=3.6.0
+
+# Translation quality estimation
+unbabel-comet>=2.2.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Jupyter
+ipython>=8.0.0
+jupyter>=1.0.0
+nbconvert>=7.0.0
+
+# Note: After installing, download the spaCy English model:
+#   python -m spacy download en_core_web_sm

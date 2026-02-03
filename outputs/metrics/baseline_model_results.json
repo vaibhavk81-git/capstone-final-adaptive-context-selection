@@ -1,0 +1,26 @@
+{
+  "model_type": "LogisticRegression",
+  "stage": 1,
+  "task": "Context Needed Classification",
+  "metrics": {
+    "train_accuracy": 0.85,
+    "test_accuracy": 0.9,
+    "test_precision": 1.0,
+    "test_recall": 0.8888888888888888,
+    "test_f1": 0.9411764705882353,
+    "test_roc_auc": 0.8888888888888888
+  },
+  "n_features": 10,
+  "features": [
+    "embedding_similarity",
+    "tfidf_similarity",
+    "bigram_overlap",
+    "has_pronoun",
+    "is_temporal_question",
+    "is_entity_question",
+    "is_yesno_question",
+    "recency_score",
+    "turn_position",
+    "speaker_role"
+  ]
+}

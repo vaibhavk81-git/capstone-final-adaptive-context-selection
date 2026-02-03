@@ -1,0 +1,2326 @@
+{
+  "metadata": {
+    "strict_dataset": "taskmaster",
+    "n_samples": 50,
+    "tower_model": "Unbabel/TowerBase-7B-v0.1",
+    "num_beams": 1,
+    "max_new_tokens": 80
+  },
+  "rows": [
+    {
+      "sample_id": "val_taskmaster_000",
+      "variant": "no_context",
+      "source_text": "I'll take the 8:00 p.m. you said.",
+      "context": [],
+      "translation": "मैंने आपकी बतायी उस  जून को  वर्ष की,  दिन हुए अलग-अल शाखा के भारतीय च"
+    },
+    {
+      "sample_id": "val_taskmaster_000",
+      "variant": "context_1",
+      "source_text": "I'll take the 8:00 p.m. you said.",
+      "context": [
+        "sure. give me a second while i look for showtimes. i found 8:10pm and 10:40pm sessions at United Artists Court Street 12 & RPX and a 10:40pm at AMC 34th Street 14."
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_000",
+      "variant": "context_2",
+      "source_text": "I'll take the 8:00 p.m. you said.",
+      "context": [
+        "After 5:00 p.m. today.",
+        "sure. give me a second while i look for showtimes. i found 8:10pm and 10:40pm sessions at United Artists Court Street 12 & RPX and a 10:40pm at AMC 34th Street 14."
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_000",
+      "variant": "context_3",
+      "source_text": "I'll take the 8:00 p.m. you said.",
+      "context": [
+        "okay, at what time?",
+        "After 5:00 p.m. today.",
+        "sure. give me a second while i look for showtimes. i found 8:10pm and 10:40pm sessions at United Artists Court Street 12 & RPX and a 10:40pm at AMC 34th Street 14."
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_000",
+      "variant": "adaptive",
+      "source_text": "I'll take the 8:00 p.m. you said.",
+      "context": [
+        "okay, at what time?",
+        "After 5:00 p.m. today.",
+        "sure. give me a second while i look for showtimes. i found 8:10pm and 10:40pm sessions at United Artists Court Street 12 & RPX and a 10:40pm at AMC 34th Street 14."
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_001",
+      "variant": "no_context",
+      "source_text": "As long as we are not in the front row, then any other seat will be fine.",
+      "context": [],
+      "translation": "जब हमने अगली रोड पर स्थायितवान कुछ नहीं है, तो भी किसी दूसरी सीट चलती ही शानद"
+    },
+    {
+      "sample_id": "val_taskmaster_001",
+      "variant": "context_1",
+      "source_text": "As long as we are not in the front row, then any other seat will be fine.",
+      "context": [
+        "Do you have a seating preference?"
+      ],
+      "translation": "हमें सीटों का प्रियता नहीं है। इसलिए अगर आप बड़े सूचना देख जाते हुँ तो वो"
+    },
+    {
+      "sample_id": "val_taskmaster_001",
+      "variant": "context_2",
+      "source_text": "As long as we are not in the front row, then any other seat will be fine.",
+      "context": [
+        "I would like 2 full-dine in tickets.",
+        "Do you have a seating preference?"
+      ],
+      "translation": ",       ."
+    },
+    {
+      "sample_id": "val_taskmaster_001",
+      "variant": "context_3",
+      "source_text": "As long as we are not in the front row, then any other seat will be fine.",
+      "context": [
+        "How many tickets do you need?",
+        "I would like 2 full-dine in tickets.",
+        "Do you have a seating preference?"
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_001",
+      "variant": "adaptive",
+      "source_text": "As long as we are not in the front row, then any other seat will be fine.",
+      "context": [
+        "I would like 2 full-dine in tickets.",
+        "Do you have a seating preference?"
+      ],
+      "translation": ",       ."
+    },
+    {
+      "sample_id": "val_taskmaster_002",
+      "variant": "no_context",
+      "source_text": "Okay.",
+      "context": [],
+      "translation": "ओके हो!"
+    },
+    {
+      "sample_id": "val_taskmaster_002",
+      "variant": "context_1",
+      "source_text": "Okay.",
+      "context": [
+        "ok, let me find theaters in your area."
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_002",
+      "variant": "context_2",
+      "source_text": "Okay.",
+      "context": [
+        "I'm in Garden Grove, California.",
+        "ok, let me find theaters in your area."
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_002",
+      "variant": "context_3",
+      "source_text": "Okay.",
+      "context": [
+        "ok, what city and state are you in?",
+        "I'm in Garden Grove, California.",
+        "ok, let me find theaters in your area."
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_002",
+      "variant": "adaptive",
+      "source_text": "Okay.",
+      "context": [],
+      "translation": "ओके हो!"
+    },
+    {
+      "sample_id": "val_taskmaster_003",
+      "variant": "no_context",
+      "source_text": "Oh, that would be perfect! What times?",
+      "context": [],
+      "translation": "ओ ही बेस्ट करना चाहिये ! कैसे ?"
+    },
+    {
+      "sample_id": "val_taskmaster_003",
+      "variant": "context_1",
+      "source_text": "Oh, that would be perfect! What times?",
+      "context": [
+        "Wow! How fun! Ok, let me see here. It looks like Mary Poppins is playing."
+      ],
+      "translation": ",       !"
+    },
+    {
+      "sample_id": "val_taskmaster_003",
+      "variant": "context_2",
+      "source_text": "Oh, that would be perfect! What times?",
+      "context": [
+        "She's turning 7, I can't believe it!",
+        "Wow! How fun! Ok, let me see here. It looks like Mary Poppins is playing."
+      ],
+      "translation": ",    !      ."
+    },
+    {
+      "sample_id": "val_taskmaster_003",
+      "variant": "context_3",
+      "source_text": "Oh, that would be perfect! What times?",
+      "context": [
+        "Sure! How old is she turning?",
+        "She's turning 7, I can't believe it!",
+        "Wow! How fun! Ok, let me see here. It looks like Mary Poppins is playing."
+      ],
+      "translation": ",    !      ."
+    },
+    {
+      "sample_id": "val_taskmaster_003",
+      "variant": "adaptive",
+      "source_text": "Oh, that would be perfect! What times?",
+      "context": [
+        "Wow! How fun! Ok, let me see here. It looks like Mary Poppins is playing."
+      ],
+      "translation": ",       !"
+    },
+    {
+      "sample_id": "val_taskmaster_004",
+      "variant": "no_context",
+      "source_text": "Yes I had failed inspection?",
+      "context": [],
+      "translation": "हाँ मैंने परीक्षण सिखाया था ?"
+    },
+    {
+      "sample_id": "val_taskmaster_004",
+      "variant": "context_1",
+      "source_text": "Yes I had failed inspection?",
+      "context": [
+        "Did you need anything else done with the car?"
+      ],
+      "translation": "?"
+    },
+    {
+      "sample_id": "val_taskmaster_004",
+      "variant": "context_2",
+      "source_text": "Yes I had failed inspection?",
+      "context": [
+        "That's great it will give me some time to grab some coffee first.",
+        "Did you need anything else done with the car?"
+      ],
+      "translation": ",     ."
+    },
+    {
+      "sample_id": "val_taskmaster_004",
+      "variant": "context_3",
+      "source_text": "Yes I had failed inspection?",
+      "context": [
+        "I called tony and he said i can drop off the hyundai at 8 am sharp on Friday morning.",
+        "That's great it will give me some time to grab some coffee first.",
+        "Did you need anything else done with the car?"
+      ],
+      "translation": ",     ."
+    },
+    {
+      "sample_id": "val_taskmaster_004",
+      "variant": "adaptive",
+      "source_text": "Yes I had failed inspection?",
+      "context": [
+        "Did you need anything else done with the car?"
+      ],
+      "translation": "?"
+    },
+    {
+      "sample_id": "val_taskmaster_005",
+      "variant": "no_context",
+      "source_text": "Yes, that is correct.",
+      "context": [],
+      "translation": "यह सच्चाई है।"
+    },
+    {
+      "sample_id": "val_taskmaster_005",
+      "variant": "context_1",
+      "source_text": "Yes, that is correct.",
+      "context": [
+        "We have a reservation for Moto on March 23rd at 5:30pm for 10 people. Is that correct?"
+      ],
+      "translation": ",  ."
+    },
+    {
+      "sample_id": "val_taskmaster_005",
+      "variant": "context_2",
+      "source_text": "Yes, that is correct.",
+      "context": [
+        "Yes please.",
+        "We have a reservation for Moto on March 23rd at 5:30pm for 10 people. Is that correct?"
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_005",
+      "variant": "context_3",
+      "source_text": "Yes, that is correct.",
+      "context": [
+        "Moto at 1120 McGavock St, Nashville, TN has a opening at 5:30pm on March 23rd. Would you like to book that?",
+        "Yes please.",
+        "We have a reservation for Moto on March 23rd at 5:30pm for 10 people. Is that correct?"
+      ],
+      "translation": ".     .                 .            . ,                  ."
+    },
+    {
+      "sample_id": "val_taskmaster_005",
+      "variant": "adaptive",
+      "source_text": "Yes, that is correct.",
+      "context": [
+        "Yes please.",
+        "We have a reservation for Moto on March 23rd at 5:30pm for 10 people. Is that correct?"
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_006",
+      "variant": "no_context",
+      "source_text": "Okay",
+      "context": [],
+      "translation": "ओके हैं!"
+    },
+    {
+      "sample_id": "val_taskmaster_006",
+      "variant": "context_1",
+      "source_text": "Okay",
+      "context": [
+        "It seems that drink is not available"
+      ],
+      "translation": "ओकेय"
+    },
+    {
+      "sample_id": "val_taskmaster_006",
+      "variant": "context_2",
+      "source_text": "Okay",
+      "context": [
+        "whipped cream, sugar and some honey",
+        "It seems that drink is not available"
+      ],
+      "translation": "ओकेय!"
+    },
+    {
+      "sample_id": "val_taskmaster_006",
+      "variant": "context_3",
+      "source_text": "Okay",
+      "context": [
+        "what would you like in it?",
+        "whipped cream, sugar and some honey",
+        "It seems that drink is not available"
+      ],
+      "translation": "ओकेय!"
+    },
+    {
+      "sample_id": "val_taskmaster_006",
+      "variant": "adaptive",
+      "source_text": "Okay",
+      "context": [],
+      "translation": "ओके हैं!"
+    },
+    {
+      "sample_id": "val_taskmaster_007",
+      "variant": "no_context",
+      "source_text": "Okay.",
+      "context": [],
+      "translation": "ओके हो!"
+    },
+    {
+      "sample_id": "val_taskmaster_007",
+      "variant": "context_1",
+      "source_text": "Okay.",
+      "context": [
+        "Okay, one moment."
+      ],
+      "translation": "ओकेय, हर्षित भागीना!"
+    },
+    {
+      "sample_id": "val_taskmaster_007",
+      "variant": "context_2",
+      "source_text": "Okay.",
+      "context": [
+        "No thanks, we are all adults.",
+        "Okay, one moment."
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_007",
+      "variant": "context_3",
+      "source_text": "Okay.",
+      "context": [
+        "Sure. Will you require any highchairs or booster seats?",
+        "No thanks, we are all adults.",
+        "Okay, one moment."
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_007",
+      "variant": "adaptive",
+      "source_text": "Okay.",
+      "context": [
+        "No thanks, we are all adults.",
+        "Okay, one moment."
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_008",
+      "variant": "no_context",
+      "source_text": "I want you to get it from the one across from the Kenwood mall on Montgomery",
+      "context": [],
+      "translation": "मैं तुरन्त केवल एक साथ ही अपने दोस्तों से आगे बढ़िया जाना चाहूँगा। मैने, म"
+    },
+    {
+      "sample_id": "val_taskmaster_008",
+      "variant": "context_1",
+      "source_text": "I want you to get it from the one across from the Kenwood mall on Montgomery",
+      "context": [
+        "Sure, where are you going to order from"
+      ],
+      "translation": "मैंने इसको खुदा बीज़ूपर विश्वास गलियार चौथी अध्यात्मा आस-पासी हाँडी ट्रेन"
+    },
+    {
+      "sample_id": "val_taskmaster_008",
+      "variant": "context_2",
+      "source_text": "I want you to get it from the one across from the Kenwood mall on Montgomery",
+      "context": [
+        "Hi Bob, can you get me a drink from Starbucks",
+        "Sure, where are you going to order from"
+      ],
+      "translation": ".           .   ,                  ."
+    },
+    {
+      "sample_id": "val_taskmaster_008",
+      "variant": "context_3",
+      "source_text": "I want you to get it from the one across from the Kenwood mall on Montgomery",
+      "context": [
+        "Hi Bob, can you get me a drink from Starbucks",
+        "Sure, where are you going to order from"
+      ],
+      "translation": ".           .   ,                  ."
+    },
+    {
+      "sample_id": "val_taskmaster_008",
+      "variant": "adaptive",
+      "source_text": "I want you to get it from the one across from the Kenwood mall on Montgomery",
+      "context": [
+        "Sure, where are you going to order from"
+      ],
+      "translation": "मैंने इसको खुदा बीज़ूपर विश्वास गलियार चौथी अध्यात्मा आस-पासी हाँडी ट्रेन"
+    },
+    {
+      "sample_id": "val_taskmaster_009",
+      "variant": "no_context",
+      "source_text": "Yes, you are all set up, party of six at Joey's at 5:30pm Friday.",
+      "context": [],
+      "translation": "हाँ, आपको सभी तैयार है,  लोग जो मेंव्हिन्दू बुधवारी शाम     ज़ोय के खिला"
+    },
+    {
+      "sample_id": "val_taskmaster_009",
+      "variant": "context_1",
+      "source_text": "Yes, you are all set up, party of six at Joey's at 5:30pm Friday.",
+      "context": [
+        "Great, please book that time."
+      ],
+      "translation": "?"
+    },
+    {
+      "sample_id": "val_taskmaster_009",
+      "variant": "context_2",
+      "source_text": "Yes, you are all set up, party of six at Joey's at 5:30pm Friday.",
+      "context": [
+        "OK, it looks like they have an available time of 5:30 on Friday night.",
+        "Great, please book that time."
+      ],
+      "translation": "?       ?     ?"
+    },
+    {
+      "sample_id": "val_taskmaster_009",
+      "variant": "context_3",
+      "source_text": "Yes, you are all set up, party of six at Joey's at 5:30pm Friday.",
+      "context": [
+        "We would like to eat out side if the weather permits.",
+        "OK, it looks like they have an available time of 5:30 on Friday night.",
+        "Great, please book that time."
+      ],
+      "translation": "?"
+    },
+    {
+      "sample_id": "val_taskmaster_009",
+      "variant": "adaptive",
+      "source_text": "Yes, you are all set up, party of six at Joey's at 5:30pm Friday.",
+      "context": [
+        "OK, it looks like they have an available time of 5:30 on Friday night.",
+        "Great, please book that time."
+      ],
+      "translation": "?       ?     ?"
+    },
+    {
+      "sample_id": "val_taskmaster_010",
+      "variant": "no_context",
+      "source_text": "Perfect. Thank you!",
+      "context": [],
+      "translation": "सुप्रभात अग्निमेष जय हो।"
+    },
+    {
+      "sample_id": "val_taskmaster_010",
+      "variant": "context_1",
+      "source_text": "Perfect. Thank you!",
+      "context": [
+        "Bergamot creme brulee and chocolate fudge cake are their desserts this week."
+      ],
+      "translation": "अच्छा, धनयवें!"
+    },
+    {
+      "sample_id": "val_taskmaster_010",
+      "variant": "context_2",
+      "source_text": "Perfect. Thank you!",
+      "context": [
+        "That sounds great. What about dessert?",
+        "Bergamot creme brulee and chocolate fudge cake are their desserts this week."
+      ],
+      "translation": ".   !"
+    },
+    {
+      "sample_id": "val_taskmaster_010",
+      "variant": "context_3",
+      "source_text": "Perfect. Thank you!",
+      "context": [
+        "Sure thing. It looks like the chef is incorporating a lot of spring vegetables that are coming into season. Their special is the half rotisserie chicken with a mustard glaze.",
+        "That sounds great. What about dessert?",
+        "Bergamot creme brulee and chocolate fudge cake are their desserts this week."
+      ],
+      "translation": ",  !"
+    },
+    {
+      "sample_id": "val_taskmaster_010",
+      "variant": "adaptive",
+      "source_text": "Perfect. Thank you!",
+      "context": [],
+      "translation": "सुप्रभात अग्निमेष जय हो।"
+    },
+    {
+      "sample_id": "val_taskmaster_011",
+      "variant": "no_context",
+      "source_text": "then what is the theme",
+      "context": [],
+      "translation": "तो क्या है विषय?"
+    },
+    {
+      "sample_id": "val_taskmaster_011",
+      "variant": "context_1",
+      "source_text": "then what is the theme",
+      "context": [
+        "there is nothing other than this, but the theme is not like italian theme."
+      ],
+      "translation": "इसके अलावा नहीं बैज़ूर है। प्रथम भाग में यह जोखिम आता ही दुनिया का चट्टान क"
+    },
+    {
+      "sample_id": "val_taskmaster_011",
+      "variant": "context_2",
+      "source_text": "then what is the theme",
+      "context": [
+        "ok then what about the other foods and what is the theme of the restaurant",
+        "there is nothing other than this, but the theme is not like italian theme."
+      ],
+      "translation": "?"
+    },
+    {
+      "sample_id": "val_taskmaster_011",
+      "variant": "context_3",
+      "source_text": "then what is the theme",
+      "context": [
+        "i found a restaurant, which is italian cuisine whwere we can have pizza and pasta.",
+        "ok then what about the other foods and what is the theme of the restaurant",
+        "there is nothing other than this, but the theme is not like italian theme."
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_011",
+      "variant": "adaptive",
+      "source_text": "then what is the theme",
+      "context": [
+        "ok then what about the other foods and what is the theme of the restaurant",
+        "there is nothing other than this, but the theme is not like italian theme."
+      ],
+      "translation": "?"
+    },
+    {
+      "sample_id": "val_taskmaster_012",
+      "variant": "no_context",
+      "source_text": "No that is great! Thank you!",
+      "context": [],
+      "translation": "ये अच्छा है ! धन्यवाद !!"
+    },
+    {
+      "sample_id": "val_taskmaster_012",
+      "variant": "context_1",
+      "source_text": "No that is great! Thank you!",
+      "context": [
+        "Is there anything else I can do for you?"
+      ],
+      "translation": "इसके अलावा, मैंने आपको बहुत याद रखी थी। धन्यवाद !!!"
+    },
+    {
+      "sample_id": "val_taskmaster_012",
+      "variant": "context_2",
+      "source_text": "No that is great! Thank you!",
+      "context": [
+        "Great that is perfect for me.",
+        "Is there anything else I can do for you?"
+      ],
+      "translation": ",  ."
+    },
+    {
+      "sample_id": "val_taskmaster_012",
+      "variant": "context_3",
+      "source_text": "No that is great! Thank you!",
+      "context": [
+        "I have you set up for an appointment at your closest Advanced Auto Parts at 9 AM tomorrow.",
+        "Great that is perfect for me.",
+        "Is there anything else I can do for you?"
+      ],
+      "translation": ",  ."
+    },
+    {
+      "sample_id": "val_taskmaster_012",
+      "variant": "adaptive",
+      "source_text": "No that is great! Thank you!",
+      "context": [
+        "Great that is perfect for me.",
+        "Is there anything else I can do for you?"
+      ],
+      "translation": ",  ."
+    },
+    {
+      "sample_id": "val_taskmaster_013",
+      "variant": "no_context",
+      "source_text": "Ok, yes I was looking for a table for 4 upstairs in the jazz lounge.",
+      "context": [],
+      "translation": "ओके, याही मैंने ज़्यूज़ लोन सबसे परिभाग में चौथा तरफ टेबल खुद खोज रहा था।"
+    },
+    {
+      "sample_id": "val_taskmaster_013",
+      "variant": "context_1",
+      "source_text": "Ok, yes I was looking for a table for 4 upstairs in the jazz lounge.",
+      "context": [
+        "Yes, that's at 402 N Queen St, Lancaster, PA 17603"
+      ],
+      "translation": ",                ."
+    },
+    {
+      "sample_id": "val_taskmaster_013",
+      "variant": "context_2",
+      "source_text": "Ok, yes I was looking for a table for 4 upstairs in the jazz lounge.",
+      "context": [
+        "My first choice is The Belvedere Inn here in Lancaster. Can you look up the address for me?",
+        "Yes, that's at 402 N Queen St, Lancaster, PA 17603"
+      ],
+      "translation": ", ,              ."
+    },
+    {
+      "sample_id": "val_taskmaster_013",
+      "variant": "context_3",
+      "source_text": "Ok, yes I was looking for a table for 4 upstairs in the jazz lounge.",
+      "context": [
+        "Ok, I have a few questions first. Where, what time and what kind of tables are you looking for?",
+        "My first choice is The Belvedere Inn here in Lancaster. Can you look up the address for me?",
+        "Yes, that's at 402 N Queen St, Lancaster, PA 17603"
+      ],
+      "translation": ", ,          ."
+    },
+    {
+      "sample_id": "val_taskmaster_013",
+      "variant": "adaptive",
+      "source_text": "Ok, yes I was looking for a table for 4 upstairs in the jazz lounge.",
+      "context": [
+        "Ok, I have a few questions first. Where, what time and what kind of tables are you looking for?",
+        "My first choice is The Belvedere Inn here in Lancaster. Can you look up the address for me?",
+        "Yes, that's at 402 N Queen St, Lancaster, PA 17603"
+      ],
+      "translation": ", ,          ."
+    },
+    {
+      "sample_id": "val_taskmaster_014",
+      "variant": "no_context",
+      "source_text": "They say $20 to 25.",
+      "context": [],
+      "translation": "इसका मूल्य रुपये दो-तीन हजार है।"
+    },
+    {
+      "sample_id": "val_taskmaster_014",
+      "variant": "context_1",
+      "source_text": "They say $20 to 25.",
+      "context": [
+        "How much is the regular Lyft?"
+      ],
+      "translation": "-."
+    },
+    {
+      "sample_id": "val_taskmaster_014",
+      "variant": "context_2",
+      "source_text": "They say $20 to 25.",
+      "context": [
+        "The XL is at least $30, and it goes up from there. I don't think I need to spend that much.",
+        "How much is the regular Lyft?"
+      ],
+      "translation": ".-.."
+    },
+    {
+      "sample_id": "val_taskmaster_014",
+      "variant": "context_3",
+      "source_text": "They say $20 to 25.",
+      "context": [
+        "A personal ride, then? Or do you want an XL or a Lux?",
+        "The XL is at least $30, and it goes up from there. I don't think I need to spend that much.",
+        "How much is the regular Lyft?"
+      ],
+      "translation": "- ."
+    },
+    {
+      "sample_id": "val_taskmaster_014",
+      "variant": "adaptive",
+      "source_text": "They say $20 to 25.",
+      "context": [
+        "The XL is at least $30, and it goes up from there. I don't think I need to spend that much.",
+        "How much is the regular Lyft?"
+      ],
+      "translation": ".-.."
+    },
+    {
+      "sample_id": "val_taskmaster_015",
+      "variant": "no_context",
+      "source_text": "While you're at it, check UberX rides as well.",
+      "context": [],
+      "translation": "उसके बाद आपने यह भी जरूर तो चखिये।"
+    },
+    {
+      "sample_id": "val_taskmaster_015",
+      "variant": "context_1",
+      "source_text": "While you're at it, check UberX rides as well.",
+      "context": [
+        "From Golden Gate Park to AT&T Park? Let me check."
+      ],
+      "translation": "?    ."
+    },
+    {
+      "sample_id": "val_taskmaster_015",
+      "variant": "context_2",
+      "source_text": "While you're at it, check UberX rides as well.",
+      "context": [
+        "Well... actually. How much is a Pool ride?",
+        "From Golden Gate Park to AT&T Park? Let me check."
+      ],
+      "translation": ",      ."
+    },
+    {
+      "sample_id": "val_taskmaster_015",
+      "variant": "context_3",
+      "source_text": "While you're at it, check UberX rides as well.",
+      "context": [
+        "Sorry, boss. Just wanted to make sure.",
+        "Well... actually. How much is a Pool ride?",
+        "From Golden Gate Park to AT&T Park? Let me check."
+      ],
+      "translation": ",      ."
+    },
+    {
+      "sample_id": "val_taskmaster_015",
+      "variant": "adaptive",
+      "source_text": "While you're at it, check UberX rides as well.",
+      "context": [
+        "Well... actually. How much is a Pool ride?",
+        "From Golden Gate Park to AT&T Park? Let me check."
+      ],
+      "translation": ",      ."
+    },
+    {
+      "sample_id": "val_taskmaster_016",
+      "variant": "no_context",
+      "source_text": "This is for two people, right?",
+      "context": [],
+      "translation": "ये दोनों की बात है।"
+    },
+    {
+      "sample_id": "val_taskmaster_016",
+      "variant": "context_1",
+      "source_text": "This is for two people, right?",
+      "context": [
+        "Yes, this is for St. Elmo's."
+      ],
+      "translation": "यह दोनों के लिए है, अच्छा ?"
+    },
+    {
+      "sample_id": "val_taskmaster_016",
+      "variant": "context_2",
+      "source_text": "This is for two people, right?",
+      "context": [
+        "Great. St. Elmo's and not Ruth's Chris, correct?",
+        "Yes, this is for St. Elmo's."
+      ],
+      "translation": "\"This is for Two People Only\""
+    },
+    {
+      "sample_id": "val_taskmaster_016",
+      "variant": "context_3",
+      "source_text": "This is for two people, right?",
+      "context": [
+        "Yes, that is available.",
+        "Great. St. Elmo's and not Ruth's Chris, correct?",
+        "Yes, this is for St. Elmo's."
+      ],
+      "translation": "\"This is for Two People Only\""
+    },
+    {
+      "sample_id": "val_taskmaster_016",
+      "variant": "adaptive",
+      "source_text": "This is for two people, right?",
+      "context": [
+        "Great. St. Elmo's and not Ruth's Chris, correct?",
+        "Yes, this is for St. Elmo's."
+      ],
+      "translation": "\"This is for Two People Only\""
+    },
+    {
+      "sample_id": "val_taskmaster_017",
+      "variant": "no_context",
+      "source_text": "A venti will do the trick.",
+      "context": [],
+      "translation": "एक वेंटी होगा यह तरल प्रभाव सम्बन्धित है।"
+    },
+    {
+      "sample_id": "val_taskmaster_017",
+      "variant": "context_1",
+      "source_text": "A venti will do the trick.",
+      "context": [
+        "What size would you like?"
+      ],
+      "translation": "?    ."
+    },
+    {
+      "sample_id": "val_taskmaster_017",
+      "variant": "context_2",
+      "source_text": "A venti will do the trick.",
+      "context": [
+        "Oh yeah, please tell them extra whipped cream. I like my whipped cream!",
+        "What size would you like?"
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_017",
+      "variant": "context_3",
+      "source_text": "A venti will do the trick.",
+      "context": [
+        "Are you okay with the whipped cream on top?",
+        "Oh yeah, please tell them extra whipped cream. I like my whipped cream!",
+        "What size would you like?"
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_017",
+      "variant": "adaptive",
+      "source_text": "A venti will do the trick.",
+      "context": [],
+      "translation": "एक वेंटी होगा यह तरल प्रभाव सिखाने में अच्छा है।"
+    },
+    {
+      "sample_id": "val_taskmaster_018",
+      "variant": "no_context",
+      "source_text": "What time is it anyway?",
+      "context": [],
+      "translation": "क्या बताई है ?"
+    },
+    {
+      "sample_id": "val_taskmaster_018",
+      "variant": "context_1",
+      "source_text": "What time is it anyway?",
+      "context": [
+        "Okay, I can do that."
+      ],
+      "translation": "यहाँ क्या बात रही है ?"
+    },
+    {
+      "sample_id": "val_taskmaster_018",
+      "variant": "context_2",
+      "source_text": "What time is it anyway?",
+      "context": [
+        "I thought I wanted to schedule it for later but let's just do it for now.",
+        "Okay, I can do that."
+      ],
+      "translation": "--  ."
+    },
+    {
+      "sample_id": "val_taskmaster_018",
+      "variant": "context_3",
+      "source_text": "What time is it anyway?",
+      "context": [
+        "Alright, I've got you for one large Pepperoni, mushrooms, green peppers and onions deep dish stuffed pizza from Giordano's.",
+        "I thought I wanted to schedule it for later but let's just do it for now.",
+        "Okay, I can do that."
+      ],
+      "translation": "?                     .                  .        ,         !"
+    },
+    {
+      "sample_id": "val_taskmaster_018",
+      "variant": "adaptive",
+      "source_text": "What time is it anyway?",
+      "context": [
+        "I thought I wanted to schedule it for later but let's just do it for now.",
+        "Okay, I can do that."
+      ],
+      "translation": "--  ."
+    },
+    {
+      "sample_id": "val_taskmaster_019",
+      "variant": "no_context",
+      "source_text": "Ok, I think I'd like to make a reservation for Totoraku instead",
+      "context": [],
+      "translation": "ओक मैंने टोटराकू पर बुलावती होना चाहिये"
+    },
+    {
+      "sample_id": "val_taskmaster_019",
+      "variant": "context_1",
+      "source_text": "Ok, I think I'd like to make a reservation for Totoraku instead",
+      "context": [
+        "That is also unavailable."
+      ],
+      "translation": "उसको भी अवैध है। मेरा बुलायेंगा?"
+    },
+    {
+      "sample_id": "val_taskmaster_019",
+      "variant": "context_2",
+      "source_text": "Ok, I think I'd like to make a reservation for Totoraku instead",
+      "context": [
+        "Okay, what about 8?",
+        "That is also unavailable."
+      ],
+      "translation": ",        ."
+    },
+    {
+      "sample_id": "val_taskmaster_019",
+      "variant": "context_3",
+      "source_text": "Ok, I think I'd like to make a reservation for Totoraku instead",
+      "context": [
+        "Okay. Unfortunately there are currently no reservations available for 7",
+        "Okay, what about 8?",
+        "That is also unavailable."
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_019",
+      "variant": "adaptive",
+      "source_text": "Ok, I think I'd like to make a reservation for Totoraku instead",
+      "context": [
+        "Okay. Unfortunately there are currently no reservations available for 7",
+        "That is also unavailable."
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_020",
+      "variant": "no_context",
+      "source_text": "No, I wanted to make reservations for Saturday.",
+      "context": [],
+      "translation": "नहीं मैं साबत के लिए रजिस्ट्रेशन करना चाहूज़ था।"
+    },
+    {
+      "sample_id": "val_taskmaster_020",
+      "variant": "context_1",
+      "source_text": "No, I wanted to make reservations for Saturday.",
+      "context": [
+        "The only day that the restaurant opens that early is on Sunday. Would this day be ok for you?"
+      ],
+      "translation": "नहीं, मैं सोमवार के लिए बुलाया जाता था।"
+    },
+    {
+      "sample_id": "val_taskmaster_020",
+      "variant": "context_2",
+      "source_text": "No, I wanted to make reservations for Saturday.",
+      "context": [
+        "I would like to make reservations for 9:30 AM.",
+        "The only day that the restaurant opens that early is on Sunday. Would this day be ok for you?"
+      ],
+      "translation": ",         ."
+    },
+    {
+      "sample_id": "val_taskmaster_020",
+      "variant": "context_3",
+      "source_text": "No, I wanted to make reservations for Saturday.",
+      "context": [
+        "This should be no problem. What time would you like to make reservations for?",
+        "I would like to make reservations for 9:30 AM.",
+        "The only day that the restaurant opens that early is on Sunday. Would this day be ok for you?"
+      ],
+      "translation": ",         ."
+    },
+    {
+      "sample_id": "val_taskmaster_020",
+      "variant": "adaptive",
+      "source_text": "No, I wanted to make reservations for Saturday.",
+      "context": [
+        "This should be no problem. What time would you like to make reservations for?",
+        "I would like to make reservations for 9:30 AM.",
+        "The only day that the restaurant opens that early is on Sunday. Would this day be ok for you?"
+      ],
+      "translation": ",         ."
+    },
+    {
+      "sample_id": "val_taskmaster_021",
+      "variant": "no_context",
+      "source_text": "I guess that will have to do. Can you reserve that time for me please",
+      "context": [],
+      "translation": "मैं ऐसा करने वाली हूँ। तुम्हारे पास योगदान बिलकुल अच्छा है, ज़रूर आपको भी"
+    },
+    {
+      "sample_id": "val_taskmaster_021",
+      "variant": "context_1",
+      "source_text": "I guess that will have to do. Can you reserve that time for me please",
+      "context": [
+        "unfortunately, there are no more appointments available today. There is a time slot open tomorrow morning at 830am, would that work"
+      ],
+      "translation": "उम्री का संयुक्त अनिवेशण है। जब आप - लाख को दूध ग्राहक के साथ भारत में ट"
+    },
+    {
+      "sample_id": "val_taskmaster_021",
+      "variant": "context_2",
+      "source_text": "I guess that will have to do. Can you reserve that time for me please",
+      "context": [
+        "do you think you can get me in there by 2pm this after, I really want to get this fixed ASAP before I leave on my road trip",
+        "unfortunately, there are no more appointments available today. There is a time slot open tomorrow morning at 830am, would that work"
+      ],
+      "translation": "इसके लिये हमारी तैयार नहीं होगी। आप अब जान देखिया क्या?"
+    },
+    {
+      "sample_id": "val_taskmaster_021",
+      "variant": "context_3",
+      "source_text": "I guess that will have to do. Can you reserve that time for me please",
+      "context": [
+        "2012 Honda Civic, got it",
+        "do you think you can get me in there by 2pm this after, I really want to get this fixed ASAP before I leave on my road trip",
+        "unfortunately, there are no more appointments available today. There is a time slot open tomorrow morning at 830am, would that work"
+      ],
+      "translation": "मैंने इसका प्रतिबद्ध अवशोषण ही किया। आज भी लगभग  बजे तक कुछ चीज़ खूब थी।"
+    },
+    {
+      "sample_id": "val_taskmaster_021",
+      "variant": "adaptive",
+      "source_text": "I guess that will have to do. Can you reserve that time for me please",
+      "context": [
+        "do you think you can get me in there by 2pm this after, I really want to get this fixed ASAP before I leave on my road trip",
+        "unfortunately, there are no more appointments available today. There is a time slot open tomorrow morning at 830am, would that work"
+      ],
+      "translation": "इसके लिये हमारी तैयार नहीं होगी। आप अब जान देखिया क्या?"
+    },
+    {
+      "sample_id": "val_taskmaster_022",
+      "variant": "no_context",
+      "source_text": "Oh yeah, I forgot about that. Alright, I got the dam. Thank you. I'm sorry I forgot about the phone number.",
+      "context": [],
+      "translation": "ओ हेय, मैंने जो बात की थी पर खुद भूल गया। अच्छा, आप सिर्फ़ डाम ले लिया है।"
+    },
+    {
+      "sample_id": "val_taskmaster_022",
+      "variant": "context_1",
+      "source_text": "Oh yeah, I forgot about that. Alright, I got the dam. Thank you. I'm sorry I forgot about the phone number.",
+      "context": [
+        "here's the number in case you needed it. 9 1 6, 4 4 7, 4 0 4 0."
+      ],
+      "translation": ",        . ,      ."
+    },
+    {
+      "sample_id": "val_taskmaster_022",
+      "variant": "context_2",
+      "source_text": "Oh yeah, I forgot about that. Alright, I got the dam. Thank you. I'm sorry I forgot about the phone number.",
+      "context": [
+        "Perfect, that's all I needed to know. Thank you very much for your help.",
+        "here's the number in case you needed it. 9 1 6, 4 4 7, 4 0 4 0."
+      ],
+      "translation": ",    . ,      .      ."
+    },
+    {
+      "sample_id": "val_taskmaster_022",
+      "variant": "context_3",
+      "source_text": "Oh yeah, I forgot about that. Alright, I got the dam. Thank you. I'm sorry I forgot about the phone number.",
+      "context": [
+        "tonight they will close at 10pm.",
+        "Perfect, that's all I needed to know. Thank you very much for your help.",
+        "here's the number in case you needed it. 9 1 6, 4 4 7, 4 0 4 0."
+      ],
+      "translation": ",    . ,      .      ."
+    },
+    {
+      "sample_id": "val_taskmaster_022",
+      "variant": "adaptive",
+      "source_text": "Oh yeah, I forgot about that. Alright, I got the dam. Thank you. I'm sorry I forgot about the phone number.",
+      "context": [
+        "Perfect, that's all I needed to know. Thank you very much for your help.",
+        "here's the number in case you needed it. 9 1 6, 4 4 7, 4 0 4 0."
+      ],
+      "translation": ",    . ,      .      ."
+    },
+    {
+      "sample_id": "val_taskmaster_023",
+      "variant": "no_context",
+      "source_text": "Okay. Can you tell me the duration of the trip?",
+      "context": [],
+      "translation": "ओके हो! तुम्हारी यात्रा किसनी लगभग आज पूरीं थी ?"
+    },
+    {
+      "sample_id": "val_taskmaster_023",
+      "variant": "context_1",
+      "source_text": "Okay. Can you tell me the duration of the trip?",
+      "context": [
+        "you got it. you're all set. your uberx is booked for tonight at 9pm."
+      ],
+      "translation": ",           ?"
+    },
+    {
+      "sample_id": "val_taskmaster_023",
+      "variant": "context_2",
+      "source_text": "Okay. Can you tell me the duration of the trip?",
+      "context": [
+        "Okay, and I need to be picked up tonight at 9:00.",
+        "you got it. you're all set. your uberx is booked for tonight at 9pm."
+      ],
+      "translation": "?"
+    },
+    {
+      "sample_id": "val_taskmaster_023",
+      "variant": "context_3",
+      "source_text": "Okay. Can you tell me the duration of the trip?",
+      "context": [
+        "correct, that is for uberx.",
+        "Okay, and I need to be picked up tonight at 9:00.",
+        "you got it. you're all set. your uberx is booked for tonight at 9pm."
+      ],
+      "translation": ".         ?"
+    },
+    {
+      "sample_id": "val_taskmaster_023",
+      "variant": "adaptive",
+      "source_text": "Okay. Can you tell me the duration of the trip?",
+      "context": [],
+      "translation": "ओके हो! तुम्हारी यात्रा किसनी लगभग आज पूरीं थी ?"
+    },
+    {
+      "sample_id": "val_taskmaster_024",
+      "variant": "no_context",
+      "source_text": "Okay.",
+      "context": [],
+      "translation": "ओके हो!"
+    },
+    {
+      "sample_id": "val_taskmaster_024",
+      "variant": "context_1",
+      "source_text": "Okay.",
+      "context": [
+        "let me check what's available for that day."
+      ],
+      "translation": "ओकेय!"
+    },
+    {
+      "sample_id": "val_taskmaster_024",
+      "variant": "context_2",
+      "source_text": "Okay.",
+      "context": [
+        "Thanks. Not really.",
+        "let me check what's available for that day."
+      ],
+      "translation": ",     ."
+    },
+    {
+      "sample_id": "val_taskmaster_024",
+      "variant": "context_3",
+      "source_text": "Okay.",
+      "context": [
+        "awesome, take care.",
+        "Thanks. Not really.",
+        "let me check what's available for that day."
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_024",
+      "variant": "adaptive",
+      "source_text": "Okay.",
+      "context": [],
+      "translation": "ओके हो!"
+    },
+    {
+      "sample_id": "val_taskmaster_025",
+      "variant": "no_context",
+      "source_text": "Yes, right now, please. As soon as possible.",
+      "context": [],
+      "translation": "हाँ अगर तुम्हें किसी भी पूर्ण जन्म को देखने के लिये आशा बचाने..."
+    },
+    {
+      "sample_id": "val_taskmaster_025",
+      "variant": "context_1",
+      "source_text": "Yes, right now, please. As soon as possible.",
+      "context": [
+        "for four people going from the golden gate bridge to lake merritt using a uber xl it will cost $57.58 and take about 35 minutes. should i book this for you right now?"
+      ],
+      "translation": ",  ."
+    },
+    {
+      "sample_id": "val_taskmaster_025",
+      "variant": "context_2",
+      "source_text": "Yes, right now, please. As soon as possible.",
+      "context": [
+        "Sounds good. Thank you.",
+        "for four people going from the golden gate bridge to lake merritt using a uber xl it will cost $57.58 and take about 35 minutes. should i book this for you right now?"
+      ],
+      "translation": ", ."
+    },
+    {
+      "sample_id": "val_taskmaster_025",
+      "variant": "context_3",
+      "source_text": "Yes, right now, please. As soon as possible.",
+      "context": [
+        "oh, let me adjust the number of passengers.",
+        "Sounds good. Thank you.",
+        "for four people going from the golden gate bridge to lake merritt using a uber xl it will cost $57.58 and take about 35 minutes. should i book this for you right now?"
+      ],
+      "translation": ", ."
+    },
+    {
+      "sample_id": "val_taskmaster_025",
+      "variant": "adaptive",
+      "source_text": "Yes, right now, please. As soon as possible.",
+      "context": [
+        "Sounds good. Thank you.",
+        "for four people going from the golden gate bridge to lake merritt using a uber xl it will cost $57.58 and take about 35 minutes. should i book this for you right now?"
+      ],
+      "translation": ", ."
+    },
+    {
+      "sample_id": "val_taskmaster_026",
+      "variant": "no_context",
+      "source_text": "Yes.",
+      "context": [],
+      "translation": "हाँ ।"
+    },
+    {
+      "sample_id": "val_taskmaster_026",
+      "variant": "context_1",
+      "source_text": "Yes.",
+      "context": [
+        "sure, give me a second while i search that for you. did you say you want italian food?"
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_026",
+      "variant": "context_2",
+      "source_text": "Yes.",
+      "context": [
+        "I'd like a big restaurant, fast service and a moderate price.",
+        "sure, give me a second while i search that for you. did you say you want italian food?"
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_026",
+      "variant": "context_3",
+      "source_text": "Yes.",
+      "context": [
+        "ok, besides the food, what kind of restaurant would you like?",
+        "I'd like a big restaurant, fast service and a moderate price.",
+        "sure, give me a second while i search that for you. did you say you want italian food?"
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_026",
+      "variant": "adaptive",
+      "source_text": "Yes.",
+      "context": [],
+      "translation": "हाँ ।"
+    },
+    {
+      "sample_id": "val_taskmaster_027",
+      "variant": "no_context",
+      "source_text": "I think I'll just do pepperoni and green peppers. Make sure you get the garlic butter parmesan crust, too.",
+      "context": [],
+      "translation": "मैं पीपरोनि और ग्रीन पेपर्स का ख़ाली होने वालू अच्छा तरीका। जब आप गर्लिक बट"
+    },
+    {
+      "sample_id": "val_taskmaster_027",
+      "variant": "context_1",
+      "source_text": "I think I'll just do pepperoni and green peppers. Make sure you get the garlic butter parmesan crust, too.",
+      "context": [
+        "Ok, I'll order for you. What do you want on it?"
+      ],
+      "translation": "हाँ, मैंने आपको खरीद लिया है। व्यस्त बच्चो! अगर आज भी शुरू कर दें तो मुझे"
+    },
+    {
+      "sample_id": "val_taskmaster_027",
+      "variant": "context_2",
+      "source_text": "I think I'll just do pepperoni and green peppers. Make sure you get the garlic butter parmesan crust, too.",
+      "context": [
+        "Hey, I'd like to order some pizza for lunch. Marco's sounds good.",
+        "Ok, I'll order for you. What do you want on it?"
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_027",
+      "variant": "context_3",
+      "source_text": "I think I'll just do pepperoni and green peppers. Make sure you get the garlic butter parmesan crust, too.",
+      "context": [
+        "Hey, I'd like to order some pizza for lunch. Marco's sounds good.",
+        "Ok, I'll order for you. What do you want on it?"
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_027",
+      "variant": "adaptive",
+      "source_text": "I think I'll just do pepperoni and green peppers. Make sure you get the garlic butter parmesan crust, too.",
+      "context": [
+        "Hey, I'd like to order some pizza for lunch. Marco's sounds good.",
+        "Ok, I'll order for you. What do you want on it?"
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_028",
+      "variant": "no_context",
+      "source_text": "Yes.",
+      "context": [],
+      "translation": "हाँ ।"
+    },
+    {
+      "sample_id": "val_taskmaster_028",
+      "variant": "context_1",
+      "source_text": "Yes.",
+      "context": [
+        "Would you like the 7:00 pm booking for a table at Zio's near the South window on Friday the 22nd?"
+      ],
+      "translation": ",             ."
+    },
+    {
+      "sample_id": "val_taskmaster_028",
+      "variant": "context_2",
+      "source_text": "Yes.",
+      "context": [
+        "Yes, book the table for 7:00 pm Friday night. Please ask for a table near the South window.",
+        "Would you like the 7:00 pm booking for a table at Zio's near the South window on Friday the 22nd?"
+      ],
+      "translation": ".     .    .         .       .   ."
+    },
+    {
+      "sample_id": "val_taskmaster_028",
+      "variant": "context_3",
+      "source_text": "Yes.",
+      "context": [
+        "Would you like to book a table for two at Zio's?",
+        "Yes, book the table for 7:00 pm Friday night. Please ask for a table near the South window.",
+        "Would you like the 7:00 pm booking for a table at Zio's near the South window on Friday the 22nd?"
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_028",
+      "variant": "adaptive",
+      "source_text": "Yes.",
+      "context": [],
+      "translation": "हाँ ।"
+    },
+    {
+      "sample_id": "val_taskmaster_029",
+      "variant": "no_context",
+      "source_text": "That'll be great.",
+      "context": [],
+      "translation": "यह अच्छा लगेगा।"
+    },
+    {
+      "sample_id": "val_taskmaster_029",
+      "variant": "context_1",
+      "source_text": "That'll be great.",
+      "context": [
+        "I can look for a place under $100."
+      ],
+      "translation": "यहाँ कोर्स में आने वाली बच्चियों के प्रतिदिन जुगलू खाने-पीने, शैक्षणिक भाग क"
+    },
+    {
+      "sample_id": "val_taskmaster_029",
+      "variant": "context_2",
+      "source_text": "That'll be great.",
+      "context": [
+        "Well, I don't want to spend too much. I'd like to keep it under $100 if possible but I can go above that if that's not do able.",
+        "I can look for a place under $100."
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_029",
+      "variant": "context_3",
+      "source_text": "That'll be great.",
+      "context": [
+        "What is your price limit?",
+        "Well, I don't want to spend too much. I'd like to keep it under $100 if possible but I can go above that if that's not do able.",
+        "I can look for a place under $100."
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_029",
+      "variant": "adaptive",
+      "source_text": "That'll be great.",
+      "context": [
+        "Well, I don't want to spend too much. I'd like to keep it under $100 if possible but I can go above that if that's not do able.",
+        "I can look for a place under $100."
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_030",
+      "variant": "no_context",
+      "source_text": "The restaurant should be very calm and must be clean.",
+      "context": [],
+      "translation": "एक रेस्टोरन मिली जाने वाली, बहुत शांत रखना चाहिये और पूरी ग़रीबी देखने-देकर"
+    },
+    {
+      "sample_id": "val_taskmaster_030",
+      "variant": "context_1",
+      "source_text": "The restaurant should be very calm and must be clean.",
+      "context": [
+        "Okay."
+      ],
+      "translation": "हाँ, रेस्टोरन बहुत शांत किया जायेगा और पूरी ख़रच में दर्द नहीं आता।"
+    },
+    {
+      "sample_id": "val_taskmaster_030",
+      "variant": "context_2",
+      "source_text": "The restaurant should be very calm and must be clean.",
+      "context": [
+        "I would like to choose a friendly, calm atmosphere.",
+        "Okay."
+      ],
+      "translation": "दीरेखा किया जाता है की उसने बहुत शांत मध्यम वाली पड़ोसी चुभना चाहिए। अगर आप"
+    },
+    {
+      "sample_id": "val_taskmaster_030",
+      "variant": "context_3",
+      "source_text": "The restaurant should be very calm and must be clean.",
+      "context": [
+        "What was that?",
+        "I would like to choose a friendly, calm atmosphere.",
+        "Okay."
+      ],
+      "translation": "दीरेखा किया जाता है की उसने बहुत शांत मध्यम वाला पड़ोसी चुभना चाहिए। अगर आप"
+    },
+    {
+      "sample_id": "val_taskmaster_030",
+      "variant": "adaptive",
+      "source_text": "The restaurant should be very calm and must be clean.",
+      "context": [],
+      "translation": "एक रेस्टोरन मिली जाने वाली, बहुत शांत रखना चाहिये और पूरी ग़रीबी देखने-देकर"
+    },
+    {
+      "sample_id": "val_taskmaster_031",
+      "variant": "no_context",
+      "source_text": "Okay. How long is the drive from Santa Rosa, California to this restaurant?",
+      "context": [],
+      "translation": "ओके हैंग्राजीस्टन में यह बिल्डिंग को आप तुरूण कर सकते थे। अधिक विश्वास देखिये"
+    },
+    {
+      "sample_id": "val_taskmaster_031",
+      "variant": "context_1",
+      "source_text": "Okay. How long is the drive from Santa Rosa, California to this restaurant?",
+      "context": [
+        "They have Sweet Corn & Shrimp Risotto?"
+      ],
+      "translation": "?"
+    },
+    {
+      "sample_id": "val_taskmaster_031",
+      "variant": "context_2",
+      "source_text": "Okay. How long is the drive from Santa Rosa, California to this restaurant?",
+      "context": [
+        "Okay. What kind of seafood dishes do they serve?",
+        "They have Sweet Corn & Shrimp Risotto?"
+      ],
+      "translation": "?"
+    },
+    {
+      "sample_id": "val_taskmaster_031",
+      "variant": "context_3",
+      "source_text": "Okay. How long is the drive from Santa Rosa, California to this restaurant?",
+      "context": [
+        "Yes, they do take reservations you can call them on (707) 634-6142.",
+        "Okay. What kind of seafood dishes do they serve?",
+        "They have Sweet Corn & Shrimp Risotto?"
+      ],
+      "translation": ".     ?"
+    },
+    {
+      "sample_id": "val_taskmaster_031",
+      "variant": "adaptive",
+      "source_text": "Okay. How long is the drive from Santa Rosa, California to this restaurant?",
+      "context": [
+        "Okay. What kind of seafood dishes do they serve?",
+        "They have Sweet Corn & Shrimp Risotto?"
+      ],
+      "translation": "?"
+    },
+    {
+      "sample_id": "val_taskmaster_032",
+      "variant": "no_context",
+      "source_text": "Awesome. I hope that you have a great day as well. Thank you.",
+      "context": [],
+      "translation": "महान । आपको अच्छे दिन भी रखेंगे, धनयवाद!"
+    },
+    {
+      "sample_id": "val_taskmaster_032",
+      "variant": "context_1",
+      "source_text": "Awesome. I hope that you have a great day as well. Thank you.",
+      "context": [
+        "Awesome, you're welcome, I hope you have a great day."
+      ],
+      "translation": "!         .     .  ."
+    },
+    {
+      "sample_id": "val_taskmaster_032",
+      "variant": "context_2",
+      "source_text": "Awesome. I hope that you have a great day as well. Thank you.",
+      "context": [
+        "Okay, awesome. Some good players. Now, that's pretty much all the information I was looking for on the Rockies. You gave me some solid answers, so thank you.",
+        "Awesome, you're welcome, I hope you have a great day."
+      ],
+      "translation": "!        ."
+    },
+    {
+      "sample_id": "val_taskmaster_032",
+      "variant": "context_3",
+      "source_text": "Awesome. I hope that you have a great day as well. Thank you.",
+      "context": [
+        "Two pitchers that are on the Colorado Rockies right now are John Gray, and Jeff Hoffman.",
+        "Okay, awesome. Some good players. Now, that's pretty much all the information I was looking for on the Rockies. You gave me some solid answers, so thank you.",
+        "Awesome, you're welcome, I hope you have a great day."
+      ],
+      "translation": "!    ."
+    },
+    {
+      "sample_id": "val_taskmaster_032",
+      "variant": "adaptive",
+      "source_text": "Awesome. I hope that you have a great day as well. Thank you.",
+      "context": [
+        "Okay, awesome. Some good players. Now, that's pretty much all the information I was looking for on the Rockies. You gave me some solid answers, so thank you.",
+        "Awesome, you're welcome, I hope you have a great day."
+      ],
+      "translation": "!        ."
+    },
+    {
+      "sample_id": "val_taskmaster_033",
+      "variant": "no_context",
+      "source_text": "And can you tell me who is their goalkeeper?",
+      "context": [],
+      "translation": "और तुम्हें किसनी गोलखानी ?"
+    },
+    {
+      "sample_id": "val_taskmaster_033",
+      "variant": "context_1",
+      "source_text": "And can you tell me who is their goalkeeper?",
+      "context": [
+        "Their last game played was on August 19th against Liverpool and the lost the game 1-0."
+      ],
+      "translation": ",   ?"
+    },
+    {
+      "sample_id": "val_taskmaster_033",
+      "variant": "context_2",
+      "source_text": "And can you tell me who is their goalkeeper?",
+      "context": [
+        "Can you tell me who they played last?",
+        "Their last game played was on August 19th against Liverpool and the lost the game 1-0."
+      ],
+      "translation": "?"
+    },
+    {
+      "sample_id": "val_taskmaster_033",
+      "variant": "context_3",
+      "source_text": "And can you tell me who is their goalkeeper?",
+      "context": [
+        "They are not playing right now.",
+        "Can you tell me who they played last?",
+        "Their last game played was on August 19th against Liverpool and the lost the game 1-0."
+      ],
+      "translation": ",   ?"
+    },
+    {
+      "sample_id": "val_taskmaster_033",
+      "variant": "adaptive",
+      "source_text": "And can you tell me who is their goalkeeper?",
+      "context": [
+        "Can you tell me who they played last?",
+        "Their last game played was on August 19th against Liverpool and the lost the game 1-0."
+      ],
+      "translation": "?"
+    },
+    {
+      "sample_id": "val_taskmaster_034",
+      "variant": "no_context",
+      "source_text": "Who did you say they play next?",
+      "context": [],
+      "translation": "किसने आपने  खेला ?"
+    },
+    {
+      "sample_id": "val_taskmaster_034",
+      "variant": "context_1",
+      "source_text": "Who did you say they play next?",
+      "context": [
+        "No, they play tomorrow at 11:45 a.m. vs Naadam Forest."
+      ],
+      "translation": "?"
+    },
+    {
+      "sample_id": "val_taskmaster_034",
+      "variant": "context_2",
+      "source_text": "Who did you say they play next?",
+      "context": [
+        "Are they playing right now?",
+        "No, they play tomorrow at 11:45 a.m. vs Naadam Forest."
+      ],
+      "translation": "?"
+    },
+    {
+      "sample_id": "val_taskmaster_034",
+      "variant": "context_3",
+      "source_text": "Who did you say they play next?",
+      "context": [
+        "Hello! How can I help you? Chelsea is currently in third place with three wins and one loss.",
+        "Are they playing right now?",
+        "No, they play tomorrow at 11:45 a.m. vs Naadam Forest."
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_034",
+      "variant": "adaptive",
+      "source_text": "Who did you say they play next?",
+      "context": [
+        "Are they playing right now?",
+        "No, they play tomorrow at 11:45 a.m. vs Naadam Forest."
+      ],
+      "translation": "?"
+    },
+    {
+      "sample_id": "val_taskmaster_035",
+      "variant": "no_context",
+      "source_text": "Okay. And, then who's in the first place in the Eastern Conference?",
+      "context": [],
+      "translation": "ओके हैं। तो पूरी दिशा में सबसे अग्निवाण जाता हुआ ख़लनायक कौन था ?"
+    },
+    {
+      "sample_id": "val_taskmaster_035",
+      "variant": "context_1",
+      "source_text": "Okay. And, then who's in the first place in the Eastern Conference?",
+      "context": [
+        "On their last game they played against LA Galaxy."
+      ],
+      "translation": ".        .                .        ."
+    },
+    {
+      "sample_id": "val_taskmaster_035",
+      "variant": "context_2",
+      "source_text": "Okay. And, then who's in the first place in the Eastern Conference?",
+      "context": [
+        "Well, then who did they play on their last game?",
+        "On their last game they played against LA Galaxy."
+      ],
+      "translation": ". ,               ."
+    },
+    {
+      "sample_id": "val_taskmaster_035",
+      "variant": "context_3",
+      "source_text": "Okay. And, then who's in the first place in the Eastern Conference?",
+      "context": [
+        "They were not scheduled to play on June 1st.",
+        "Well, then who did they play on their last game?",
+        "On their last game they played against LA Galaxy."
+      ],
+      "translation": ".                        .   ,      ,     ."
+    },
+    {
+      "sample_id": "val_taskmaster_035",
+      "variant": "adaptive",
+      "source_text": "Okay. And, then who's in the first place in the Eastern Conference?",
+      "context": [
+        "Well, then who did they play on their last game?",
+        "On their last game they played against LA Galaxy."
+      ],
+      "translation": ". ,               ."
+    },
+    {
+      "sample_id": "val_taskmaster_036",
+      "variant": "no_context",
+      "source_text": "Yes, that's correct.",
+      "context": [],
+      "translation": "यह सच्चाई है।"
+    },
+    {
+      "sample_id": "val_taskmaster_036",
+      "variant": "context_1",
+      "source_text": "Yes, that's correct.",
+      "context": [
+        "Just to confirm, you would like to order one order of stuffed chicken medallions and one order of pork tenderloin abracadabra along with 2 iced teas?"
+      ],
+      "translation": ",   ."
+    },
+    {
+      "sample_id": "val_taskmaster_036",
+      "variant": "context_2",
+      "source_text": "Yes, that's correct.",
+      "context": [
+        "That's all I need.",
+        "Just to confirm, you would like to order one order of stuffed chicken medallions and one order of pork tenderloin abracadabra along with 2 iced teas?"
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_036",
+      "variant": "context_3",
+      "source_text": "Yes, that's correct.",
+      "context": [
+        "Is that it?",
+        "That's all I need.",
+        "Just to confirm, you would like to order one order of stuffed chicken medallions and one order of pork tenderloin abracadabra along with 2 iced teas?"
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_036",
+      "variant": "adaptive",
+      "source_text": "Yes, that's correct.",
+      "context": [
+        "That's all I need.",
+        "Just to confirm, you would like to order one order of stuffed chicken medallions and one order of pork tenderloin abracadabra along with 2 iced teas?"
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_037",
+      "variant": "no_context",
+      "source_text": "From Miami to Amsterdam, please.",
+      "context": [],
+      "translation": "मियामी से अम्बरतोन के लिए प्लज़ हैंगू!"
+    },
+    {
+      "sample_id": "val_taskmaster_037",
+      "variant": "context_1",
+      "source_text": "From Miami to Amsterdam, please.",
+      "context": [
+        "From where you are departing and to where?"
+      ],
+      "translation": "मियामीसे अंडरव्हाट पुलिस को आगे बढ़ने देखिये।"
+    },
+    {
+      "sample_id": "val_taskmaster_037",
+      "variant": "context_2",
+      "source_text": "From Miami to Amsterdam, please.",
+      "context": [
+        "Yes, I'd like to leave this Sunday for the latest flights possible. I'd like to come back in 5 days. I'd like the cheapest, please and make sure it has WiFi.",
+        "From where you are departing and to where?"
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_037",
+      "variant": "context_3",
+      "source_text": "From Miami to Amsterdam, please.",
+      "context": [
+        "Can you give me some specifications?",
+        "Yes, I'd like to leave this Sunday for the latest flights possible. I'd like to come back in 5 days. I'd like the cheapest, please and make sure it has WiFi.",
+        "From where you are departing and to where?"
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_037",
+      "variant": "adaptive",
+      "source_text": "From Miami to Amsterdam, please.",
+      "context": [
+        "Yes, I'd like to leave this Sunday for the latest flights possible. I'd like to come back in 5 days. I'd like the cheapest, please and make sure it has WiFi.",
+        "From where you are departing and to where?"
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_038",
+      "variant": "no_context",
+      "source_text": "Okay what is the distance to the location?",
+      "context": [],
+      "translation": "ओके यह स्थान पर दूरी कितनी हैं ?"
+    },
+    {
+      "sample_id": "val_taskmaster_038",
+      "variant": "context_1",
+      "source_text": "Okay what is the distance to the location?",
+      "context": [
+        "Just a moment. Main actor is James McAvoy."
+      ],
+      "translation": ",   ?"
+    },
+    {
+      "sample_id": "val_taskmaster_038",
+      "variant": "context_2",
+      "source_text": "Okay what is the distance to the location?",
+      "context": [
+        "Who is the main actor? Okay. What is the distance to the location?",
+        "Just a moment. Main actor is James McAvoy."
+      ],
+      "translation": ",   ?"
+    },
+    {
+      "sample_id": "val_taskmaster_038",
+      "variant": "context_3",
+      "source_text": "Okay what is the distance to the location?",
+      "context": [
+        "Best movies ratings on Rotten Tomatoes at 74%.",
+        "Who is the main actor? Okay. What is the distance to the location?",
+        "Just a moment. Main actor is James McAvoy."
+      ],
+      "translation": ",   ?"
+    },
+    {
+      "sample_id": "val_taskmaster_038",
+      "variant": "adaptive",
+      "source_text": "Okay what is the distance to the location?",
+      "context": [
+        "Who is the main actor? Okay. What is the distance to the location?"
+      ],
+      "translation": "?  ,        ?"
+    },
+    {
+      "sample_id": "val_taskmaster_039",
+      "variant": "no_context",
+      "source_text": "Is The Hills Have Eyes on Hulu Plus?",
+      "context": [],
+      "translation": "हिल्स के आँखों पर हुलू  में है ?"
+    },
+    {
+      "sample_id": "val_taskmaster_039",
+      "variant": "context_1",
+      "source_text": "Is The Hills Have Eyes on Hulu Plus?",
+      "context": [
+        "Okay, here's a list of some Wes Craven movies, A Nightmare on Elm Street, Scream, The Hills Have Eyes and Scream 4."
+      ],
+      "translation": "-         .         .  ,       ,                       !"
+    },
+    {
+      "sample_id": "val_taskmaster_039",
+      "variant": "context_2",
+      "source_text": "Is The Hills Have Eyes on Hulu Plus?",
+      "context": [
+        "No, that's about it.",
+        "Okay, here's a list of some Wes Craven movies, A Nightmare on Elm Street, Scream, The Hills Have Eyes and Scream 4."
+      ],
+      "translation": ".                         !            ,"
+    },
+    {
+      "sample_id": "val_taskmaster_039",
+      "variant": "context_3",
+      "source_text": "Is The Hills Have Eyes on Hulu Plus?",
+      "context": [
+        "Okay, I can find you Wes Craven movie. Is there anything else you'd like me to search for?",
+        "No, that's about it.",
+        "Okay, here's a list of some Wes Craven movies, A Nightmare on Elm Street, Scream, The Hills Have Eyes and Scream 4."
+      ],
+      "translation": ".                ."
+    },
+    {
+      "sample_id": "val_taskmaster_039",
+      "variant": "adaptive",
+      "source_text": "Is The Hills Have Eyes on Hulu Plus?",
+      "context": [
+        "Okay, here's a list of some Wes Craven movies, A Nightmare on Elm Street, Scream, The Hills Have Eyes and Scream 4."
+      ],
+      "translation": "-         .         .  ,       ,                       !"
+    },
+    {
+      "sample_id": "val_taskmaster_040",
+      "variant": "no_context",
+      "source_text": "No, I think I'm good.",
+      "context": [],
+      "translation": "नहीं मैं अच्छा रूपये कम आता है।"
+    },
+    {
+      "sample_id": "val_taskmaster_040",
+      "variant": "context_1",
+      "source_text": "No, I think I'm good.",
+      "context": [
+        "Do you need anything else today?"
+      ],
+      "translation": ",   ."
+    },
+    {
+      "sample_id": "val_taskmaster_040",
+      "variant": "context_2",
+      "source_text": "No, I think I'm good.",
+      "context": [
+        "Thank you so much.",
+        "Do you need anything else today?"
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_040",
+      "variant": "context_3",
+      "source_text": "No, I think I'm good.",
+      "context": [
+        "Vallco Shopping Mall, 10123 N Wolfe Rd #3000, Cupertino, CA 95014.",
+        "Thank you so much.",
+        "Do you need anything else today?"
+      ],
+      "translation": ",     ."
+    },
+    {
+      "sample_id": "val_taskmaster_040",
+      "variant": "adaptive",
+      "source_text": "No, I think I'm good.",
+      "context": [],
+      "translation": "नहीं मैं अच्छा रूपये कम आता है।"
+    },
+    {
+      "sample_id": "val_taskmaster_041",
+      "variant": "no_context",
+      "source_text": "Okay, I don't want this. Can I get a song by a similar artist?",
+      "context": [],
+      "translation": "ओके हैं मुझे ये नहीं चाहिड़ो। जबरदस्ती भी पूछ गले की ख़ुशी वाली गाने आप"
+    },
+    {
+      "sample_id": "val_taskmaster_041",
+      "variant": "context_1",
+      "source_text": "Okay, I don't want this. Can I get a song by a similar artist?",
+      "context": [
+        "One second. Here's the song, Everybody Dies by Ayreon."
+      ],
+      "translation": ",      .            ?"
+    },
+    {
+      "sample_id": "val_taskmaster_041",
+      "variant": "context_2",
+      "source_text": "Okay, I don't want this. Can I get a song by a similar artist?",
+      "context": [
+        "Okay, can I hear a song that has the same name by a different artist?",
+        "One second. Here's the song, Everybody Dies by Ayreon."
+      ],
+      "translation": ",       .         ?"
+    },
+    {
+      "sample_id": "val_taskmaster_041",
+      "variant": "context_3",
+      "source_text": "Okay, I don't want this. Can I get a song by a similar artist?",
+      "context": [
+        "Here's the song, Everybody Dies by J.Cole.",
+        "Okay, can I hear a song that has the same name by a different artist?",
+        "One second. Here's the song, Everybody Dies by Ayreon."
+      ],
+      "translation": ",      .            ?"
+    },
+    {
+      "sample_id": "val_taskmaster_041",
+      "variant": "adaptive",
+      "source_text": "Okay, I don't want this. Can I get a song by a similar artist?",
+      "context": [
+        "Okay, can I hear a song that has the same name by a different artist?",
+        "One second. Here's the song, Everybody Dies by Ayreon."
+      ],
+      "translation": ",       .         ?"
+    },
+    {
+      "sample_id": "val_taskmaster_042",
+      "variant": "no_context",
+      "source_text": "Okay. Okay, That's pretty good, Not so much like Janet Jackson but I like it anyway. Thank you.",
+      "context": [],
+      "translation": "ओके हो! अच्छा गया नहीं। जैनिट जेकसन में बहुत परेशान लगता था आपकी व्यक्तित्व"
+    },
+    {
+      "sample_id": "val_taskmaster_042",
+      "variant": "context_1",
+      "source_text": "Okay. Okay, That's pretty good, Not so much like Janet Jackson but I like it anyway. Thank you.",
+      "context": [
+        "Here is the song called Untold Stories by Buju Banton."
+      ],
+      "translation": ".                 ."
+    },
+    {
+      "sample_id": "val_taskmaster_042",
+      "variant": "context_2",
+      "source_text": "Okay. Okay, That's pretty good, Not so much like Janet Jackson but I like it anyway. Thank you.",
+      "context": [
+        "Okay.",
+        "Here is the song called Untold Stories by Buju Banton."
+      ],
+      "translation": ",                 ."
+    },
+    {
+      "sample_id": "val_taskmaster_042",
+      "variant": "context_3",
+      "source_text": "Okay. Okay, That's pretty good, Not so much like Janet Jackson but I like it anyway. Thank you.",
+      "context": [
+        "Let me find a song by Buju Banton.",
+        "Okay.",
+        "Here is the song called Untold Stories by Buju Banton."
+      ],
+      "translation": ".                ."
+    },
+    {
+      "sample_id": "val_taskmaster_042",
+      "variant": "adaptive",
+      "source_text": "Okay. Okay, That's pretty good, Not so much like Janet Jackson but I like it anyway. Thank you.",
+      "context": [
+        "Let me find a song by Buju Banton.",
+        "Okay.",
+        "Here is the song called Untold Stories by Buju Banton."
+      ],
+      "translation": ".                ."
+    },
+    {
+      "sample_id": "val_taskmaster_043",
+      "variant": "no_context",
+      "source_text": "I'm looking for an American food. Maybe like a new American or modern style American.",
+      "context": [],
+      "translation": "मैं अमेरिका खानी लगती हूँ, जो आधुनिक या स्वच्छ प्रदर्शण करने वाली थी।"
+    },
+    {
+      "sample_id": "val_taskmaster_043",
+      "variant": "context_1",
+      "source_text": "I'm looking for an American food. Maybe like a new American or modern style American.",
+      "context": [
+        "What kind of food would you like?"
+      ],
+      "translation": ",    .     ."
+    },
+    {
+      "sample_id": "val_taskmaster_043",
+      "variant": "context_2",
+      "source_text": "I'm looking for an American food. Maybe like a new American or modern style American.",
+      "context": [
+        "Hi. I'm looking to find a restaurant reservation for two people.",
+        "What kind of food would you like?"
+      ],
+      "translation": ",         .                     ."
+    },
+    {
+      "sample_id": "val_taskmaster_043",
+      "variant": "context_3",
+      "source_text": "I'm looking for an American food. Maybe like a new American or modern style American.",
+      "context": [
+        "How can I help you?",
+        "Hi. I'm looking to find a restaurant reservation for two people.",
+        "What kind of food would you like?"
+      ],
+      "translation": ",         .                     ."
+    },
+    {
+      "sample_id": "val_taskmaster_043",
+      "variant": "adaptive",
+      "source_text": "I'm looking for an American food. Maybe like a new American or modern style American.",
+      "context": [
+        "Hi. I'm looking to find a restaurant reservation for two people.",
+        "What kind of food would you like?"
+      ],
+      "translation": ",         .                     ."
+    },
+    {
+      "sample_id": "val_taskmaster_044",
+      "variant": "no_context",
+      "source_text": "I was planning to order it.",
+      "context": [],
+      "translation": "मैं उसकी खरीदान प्लेन होती थी।"
+    },
+    {
+      "sample_id": "val_taskmaster_044",
+      "variant": "context_1",
+      "source_text": "I was planning to order it.",
+      "context": [
+        "Hi, How can I help you? Yes, sure I'll help you with that. Would you like to order it or cook at home, or you are planning to go out?"
+      ],
+      "translation": "मैं उसको प्राप्त होने वाली थी।"
+    },
+    {
+      "sample_id": "val_taskmaster_044",
+      "variant": "context_2",
+      "source_text": "I was planning to order it.",
+      "context": [
+        "Hi. Can you help me with the selection of food for dinner tonight?",
+        "Hi, How can I help you? Yes, sure I'll help you with that. Would you like to order it or cook at home, or you are planning to go out?"
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_044",
+      "variant": "context_3",
+      "source_text": "I was planning to order it.",
+      "context": [
+        "Hi. Can you help me with the selection of food for dinner tonight?",
+        "Hi, How can I help you? Yes, sure I'll help you with that. Would you like to order it or cook at home, or you are planning to go out?"
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_044",
+      "variant": "adaptive",
+      "source_text": "I was planning to order it.",
+      "context": [
+        "Hi, How can I help you? Yes, sure I'll help you with that. Would you like to order it or cook at home, or you are planning to go out?"
+      ],
+      "translation": "मैं उसको प्राप्त होने वाली थी।"
+    },
+    {
+      "sample_id": "val_taskmaster_045",
+      "variant": "no_context",
+      "source_text": "At least three stars but not too expensive.",
+      "context": [],
+      "translation": "मिन्या तीरेंस कोई है, लगभग अधिक पुरूष जब वो ख़ुशी देती थी।"
+    },
+    {
+      "sample_id": "val_taskmaster_045",
+      "variant": "context_1",
+      "source_text": "At least three stars but not too expensive.",
+      "context": [
+        "And how about a rating preference?"
+      ],
+      "translation": "-,    ."
+    },
+    {
+      "sample_id": "val_taskmaster_045",
+      "variant": "context_2",
+      "source_text": "At least three stars but not too expensive.",
+      "context": [
+        "Not too expensive but not cheap either.",
+        "And how about a rating preference?"
+      ],
+      "translation": "-,    ."
+    },
+    {
+      "sample_id": "val_taskmaster_045",
+      "variant": "context_3",
+      "source_text": "At least three stars but not too expensive.",
+      "context": [
+        "Okay, Chinese food. Do you have a price point?",
+        "Not too expensive but not cheap either.",
+        "And how about a rating preference?"
+      ],
+      "translation": ".        ,  .,                 ."
+    },
+    {
+      "sample_id": "val_taskmaster_045",
+      "variant": "adaptive",
+      "source_text": "At least three stars but not too expensive.",
+      "context": [
+        "Not too expensive but not cheap either.",
+        "And how about a rating preference?"
+      ],
+      "translation": "-,    ."
+    },
+    {
+      "sample_id": "val_taskmaster_046",
+      "variant": "no_context",
+      "source_text": "Who is in first place in the Eastern Conference?",
+      "context": [],
+      "translation": "कौन से पहला रिज़ोर्ट मंत्री बैंगलोर विश्वविद्यालय के अध्यक्ष भूमिका में आता ह"
+    },
+    {
+      "sample_id": "val_taskmaster_046",
+      "variant": "context_1",
+      "source_text": "Who is in first place in the Eastern Conference?",
+      "context": [
+        "Their last game was June 28th at the US Open Cup against Philadelphia where it was tied 1-1."
+      ],
+      "translation": ",        .  ,                          ?"
+    },
+    {
+      "sample_id": "val_taskmaster_046",
+      "variant": "context_2",
+      "source_text": "Who is in first place in the Eastern Conference?",
+      "context": [
+        "Who do the New York Red Bulls play last?",
+        "Their last game was June 28th at the US Open Cup against Philadelphia where it was tied 1-1."
+      ],
+      "translation": ",                             .                ."
+    },
+    {
+      "sample_id": "val_taskmaster_046",
+      "variant": "context_3",
+      "source_text": "Who is in first place in the Eastern Conference?",
+      "context": [
+        "They don't play July 1st, their next game is July 5th.",
+        "Who do the New York Red Bulls play last?",
+        "Their last game was June 28th at the US Open Cup against Philadelphia where it was tied 1-1."
+      ],
+      "translation": ".                    .                ."
+    },
+    {
+      "sample_id": "val_taskmaster_046",
+      "variant": "adaptive",
+      "source_text": "Who is in first place in the Eastern Conference?",
+      "context": [
+        "Who do the New York Red Bulls play last?",
+        "Their last game was June 28th at the US Open Cup against Philadelphia where it was tied 1-1."
+      ],
+      "translation": ",                             .                ."
+    },
+    {
+      "sample_id": "val_taskmaster_047",
+      "variant": "no_context",
+      "source_text": "Yes.",
+      "context": [],
+      "translation": "हाँ ।"
+    },
+    {
+      "sample_id": "val_taskmaster_047",
+      "variant": "context_1",
+      "source_text": "Yes.",
+      "context": [
+        "Round trip from Miami, Florida to Paris, France."
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_047",
+      "variant": "context_2",
+      "source_text": "Yes.",
+      "context": [
+        "Yes, round trip.",
+        "Round trip from Miami, Florida to Paris, France."
+      ],
+      "translation": "इसका अर्थ यही है  जब तुमने पूरी दिल ख़ोज की तो वह आगे चल गया।"
+    },
+    {
+      "sample_id": "val_taskmaster_047",
+      "variant": "context_3",
+      "source_text": "Yes.",
+      "context": [
+        "Hi, there. I think you said you need to book a flight from Miami to Paris.",
+        "Yes, round trip.",
+        "Round trip from Miami, Florida to Paris, France."
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_047",
+      "variant": "adaptive",
+      "source_text": "Yes.",
+      "context": [
+        "Yes, round trip.",
+        "Round trip from Miami, Florida to Paris, France."
+      ],
+      "translation": "इसका अर्थ यही है  जब तुमने पूरी दिल ख़ोज की तो वह आगे चल गया।"
+    },
+    {
+      "sample_id": "val_taskmaster_048",
+      "variant": "no_context",
+      "source_text": "Sure. I'd like to find a hotel for my son.",
+      "context": [],
+      "translation": "सुरक्षित है। मेरी बच्चों का घर ख़राब नहीं होगा, जिसका पूर्ण अधिकार ही हुआ हा"
+    },
+    {
+      "sample_id": "val_taskmaster_048",
+      "variant": "context_1",
+      "source_text": "Sure. I'd like to find a hotel for my son.",
+      "context": [
+        "I'm getting a lot of background noise, can you lower it?"
+      ],
+      "translation": "हाँ। मैंने पुरूष को अब सीखता है जिस लड़के वाले यह ग्राहक भी आते हे। ज़रूरी"
+    },
+    {
+      "sample_id": "val_taskmaster_048",
+      "variant": "context_2",
+      "source_text": "Sure. I'd like to find a hotel for my son.",
+      "context": [
+        "Hello. I like to find a hotel for my summer vacation.",
+        "I'm getting a lot of background noise, can you lower it?"
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_048",
+      "variant": "context_3",
+      "source_text": "Sure. I'd like to find a hotel for my son.",
+      "context": [
+        "Hi. How can I help you?",
+        "Hello. I like to find a hotel for my summer vacation.",
+        "I'm getting a lot of background noise, can you lower it?"
+      ],
+      "translation": ".          ."
+    },
+    {
+      "sample_id": "val_taskmaster_048",
+      "variant": "adaptive",
+      "source_text": "Sure. I'd like to find a hotel for my son.",
+      "context": [
+        "Hello. I like to find a hotel for my summer vacation.",
+        "I'm getting a lot of background noise, can you lower it?"
+      ],
+      "translation": "."
+    },
+    {
+      "sample_id": "val_taskmaster_049",
+      "variant": "no_context",
+      "source_text": "I need to see about a place, probably in February of 2017. It needs to be something upscale, something really nice. I got family coming with me. Probably large style contemporary kind of thing, just you know over in all really nice looking.",
+      "context": [],
+      "translation": "मैंने एक स्थान देखना चाहती हूँ। अगर वो पुलियार बनाना, ज़रूर आधा शान्ति भी ड"
+    },
+    {
+      "sample_id": "val_taskmaster_049",
+      "variant": "context_1",
+      "source_text": "I need to see about a place, probably in February of 2017. It needs to be something upscale, something really nice. I got family coming with me. Probably large style contemporary kind of thing, just you know over in all really nice looking.",
+      "context": [
+        "Okay and what are your requirements?"
+      ],
+      "translation": "मैंने एक स्थान दिखायी होगा। वर्ष - में ज़रूर आते हुँगे। बड़ा प्लेट्यूम का"
+    },
+    {
+      "sample_id": "val_taskmaster_049",
+      "variant": "context_2",
+      "source_text": "I need to see about a place, probably in February of 2017. It needs to be something upscale, something really nice. I got family coming with me. Probably large style contemporary kind of thing, just you know over in all really nice looking.",
+      "context": [
+        "I like help finding a hotel in Park City, Utah, please.",
+        "Okay and what are your requirements?"
+      ],
+      "translation": ".      ,  , ,  , ,  ."
+    },
+    {
+      "sample_id": "val_taskmaster_049",
+      "variant": "context_3",
+      "source_text": "I need to see about a place, probably in February of 2017. It needs to be something upscale, something really nice. I got family coming with me. Probably large style contemporary kind of thing, just you know over in all really nice looking.",
+      "context": [
+        "Hello, how can I help you?",
+        "I like help finding a hotel in Park City, Utah, please.",
+        "Okay and what are your requirements?"
+      ],
+      "translation": ".      ,  , ,  , ,  ."
+    },
+    {
+      "sample_id": "val_taskmaster_049",
+      "variant": "adaptive",
+      "source_text": "I need to see about a place, probably in February of 2017. It needs to be something upscale, something really nice. I got family coming with me. Probably large style contemporary kind of thing, just you know over in all really nice looking.",
+      "context": [
+        "I like help finding a hotel in Park City, Utah, please.",
+        "Okay and what are your requirements?"
+      ],
+      "translation": ".      ,  , ,  , ,  ."
+    }
+  ]
+}

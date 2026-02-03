@@ -1,0 +1,2160 @@
+{
+  "metadata": {
+    "total_samples": 50,
+    "dataset_quotas": {
+      "TASKMASTER": 50
+    },
+    "english_required": {
+      "TASKMASTER": true
+    },
+    "english_policy": "strict_source_and_context",
+    "english_policy_details": {
+      "reject_non_latin_letters": true,
+      "langdetect_required": true,
+      "langdetect_seed": 0,
+      "short_text_fallback": "allowlist_or_common_tokens"
+    },
+    "context_critical_ratio": 1.0,
+    "context_critical_threshold": 0.6,
+    "feature_histogram": {
+      "entity_coreference": 46,
+      "short_turn": 17,
+      "contextual_question": 6,
+      "pronoun": 9,
+      "discourse_connective": 9
+    }
+  },
+  "samples": [
+    {
+      "sample_id": "val_taskmaster_000",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm1-test-1001",
+      "turn_id": 9,
+      "source_text": "I'll take the 8:00 p.m. you said.",
+      "context": [
+        "okay, at what time?",
+        "After 5:00 p.m. today.",
+        "sure. give me a second while i look for showtimes. i found 8:10pm and 10:40pm sessions at United Artists Court Street 12 & RPX and a 10:40pm at AMC 34th Street 14."
+      ],
+      "context_features": [
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "sure. give me a second while i look for showtimes. i found 8:10pm and 10:40pm sessions at United Artists Court Street 12 & RPX and a 10:40pm at AMC 34th Street 14."
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "After 5:00 p.m. today.",
+            "sure. give me a second while i look for showtimes. i found 8:10pm and 10:40pm sessions at United Artists Court Street 12 & RPX and a 10:40pm at AMC 34th Street 14."
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "okay, at what time?",
+            "After 5:00 p.m. today.",
+            "sure. give me a second while i look for showtimes. i found 8:10pm and 10:40pm sessions at United Artists Court Street 12 & RPX and a 10:40pm at AMC 34th Street 14."
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_001",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm1-test-733",
+      "turn_id": 12,
+      "source_text": "As long as we are not in the front row, then any other seat will be fine.",
+      "context": [
+        "How many tickets do you need?",
+        "I would like 2 full-dine in tickets.",
+        "Do you have a seating preference?"
+      ],
+      "context_features": [
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "Do you have a seating preference?"
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "I would like 2 full-dine in tickets.",
+            "Do you have a seating preference?"
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "How many tickets do you need?",
+            "I would like 2 full-dine in tickets.",
+            "Do you have a seating preference?"
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_002",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm1-train-10532",
+      "turn_id": 5,
+      "source_text": "Okay.",
+      "context": [
+        "ok, what city and state are you in?",
+        "I'm in Garden Grove, California.",
+        "ok, let me find theaters in your area."
+      ],
+      "context_features": [
+        "short_turn"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "ok, let me find theaters in your area."
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "I'm in Garden Grove, California.",
+            "ok, let me find theaters in your area."
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "ok, what city and state are you in?",
+            "I'm in Garden Grove, California.",
+            "ok, let me find theaters in your area."
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_003",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm1-train-1320",
+      "turn_id": 4,
+      "source_text": "Oh, that would be perfect! What times?",
+      "context": [
+        "Sure! How old is she turning?",
+        "She's turning 7, I can't believe it!",
+        "Wow! How fun! Ok, let me see here. It looks like Mary Poppins is playing."
+      ],
+      "context_features": [
+        "contextual_question",
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "Wow! How fun! Ok, let me see here. It looks like Mary Poppins is playing."
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "She's turning 7, I can't believe it!",
+            "Wow! How fun! Ok, let me see here. It looks like Mary Poppins is playing."
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "Sure! How old is she turning?",
+            "She's turning 7, I can't believe it!",
+            "Wow! How fun! Ok, let me see here. It looks like Mary Poppins is playing."
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_004",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm1-train-1383",
+      "turn_id": 12,
+      "source_text": "Yes I had failed inspection?",
+      "context": [
+        "I called tony and he said i can drop off the hyundai at 8 am sharp on Friday morning.",
+        "That's great it will give me some time to grab some coffee first.",
+        "Did you need anything else done with the car?"
+      ],
+      "context_features": [
+        "short_turn",
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "Did you need anything else done with the car?"
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "That's great it will give me some time to grab some coffee first.",
+            "Did you need anything else done with the car?"
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "I called tony and he said i can drop off the hyundai at 8 am sharp on Friday morning.",
+            "That's great it will give me some time to grab some coffee first.",
+            "Did you need anything else done with the car?"
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_005",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm1-train-1412",
+      "turn_id": 16,
+      "source_text": "Yes, that is correct.",
+      "context": [
+        "Moto at 1120 McGavock St, Nashville, TN has a opening at 5:30pm on March 23rd. Would you like to book that?",
+        "Yes please.",
+        "We have a reservation for Moto on March 23rd at 5:30pm for 10 people. Is that correct?"
+      ],
+      "context_features": [
+        "short_turn",
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "We have a reservation for Moto on March 23rd at 5:30pm for 10 people. Is that correct?"
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "Yes please.",
+            "We have a reservation for Moto on March 23rd at 5:30pm for 10 people. Is that correct?"
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "Moto at 1120 McGavock St, Nashville, TN has a opening at 5:30pm on March 23rd. Would you like to book that?",
+            "Yes please.",
+            "We have a reservation for Moto on March 23rd at 5:30pm for 10 people. Is that correct?"
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_006",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm1-train-1524",
+      "turn_id": 6,
+      "source_text": "Okay",
+      "context": [
+        "what would you like in it?",
+        "whipped cream, sugar and some honey",
+        "It seems that drink is not available"
+      ],
+      "context_features": [
+        "short_turn"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "It seems that drink is not available"
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "whipped cream, sugar and some honey",
+            "It seems that drink is not available"
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "what would you like in it?",
+            "whipped cream, sugar and some honey",
+            "It seems that drink is not available"
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_007",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm1-train-1605",
+      "turn_id": 18,
+      "source_text": "Okay.",
+      "context": [
+        "Sure. Will you require any highchairs or booster seats?",
+        "No thanks, we are all adults.",
+        "Okay, one moment."
+      ],
+      "context_features": [
+        "short_turn",
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "Okay, one moment."
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "No thanks, we are all adults.",
+            "Okay, one moment."
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "Sure. Will you require any highchairs or booster seats?",
+            "No thanks, we are all adults.",
+            "Okay, one moment."
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_008",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm1-train-21",
+      "turn_id": 2,
+      "source_text": "I want you to get it from the one across from the Kenwood mall on Montgomery",
+      "context": [
+        "Hi Bob, can you get me a drink from Starbucks",
+        "Sure, where are you going to order from"
+      ],
+      "context_features": [
+        "pronoun",
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "Sure, where are you going to order from"
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "Hi Bob, can you get me a drink from Starbucks",
+            "Sure, where are you going to order from"
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "Hi Bob, can you get me a drink from Starbucks",
+            "Sure, where are you going to order from"
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_009",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm1-train-2146",
+      "turn_id": 14,
+      "source_text": "Yes, you are all set up, party of six at Joey's at 5:30pm Friday.",
+      "context": [
+        "We would like to eat out side if the weather permits.",
+        "OK, it looks like they have an available time of 5:30 on Friday night.",
+        "Great, please book that time."
+      ],
+      "context_features": [
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "Great, please book that time."
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "OK, it looks like they have an available time of 5:30 on Friday night.",
+            "Great, please book that time."
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "We would like to eat out side if the weather permits.",
+            "OK, it looks like they have an available time of 5:30 on Friday night.",
+            "Great, please book that time."
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_010",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm1-train-2439",
+      "turn_id": 18,
+      "source_text": "Perfect. Thank you!",
+      "context": [
+        "Sure thing. It looks like the chef is incorporating a lot of spring vegetables that are coming into season. Their special is the half rotisserie chicken with a mustard glaze.",
+        "That sounds great. What about dessert?",
+        "Bergamot creme brulee and chocolate fudge cake are their desserts this week."
+      ],
+      "context_features": [
+        "short_turn",
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "Bergamot creme brulee and chocolate fudge cake are their desserts this week."
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "That sounds great. What about dessert?",
+            "Bergamot creme brulee and chocolate fudge cake are their desserts this week."
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "Sure thing. It looks like the chef is incorporating a lot of spring vegetables that are coming into season. Their special is the half rotisserie chicken with a mustard glaze.",
+            "That sounds great. What about dessert?",
+            "Bergamot creme brulee and chocolate fudge cake are their desserts this week."
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_011",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm1-train-3251",
+      "turn_id": 14,
+      "source_text": "then what is the theme",
+      "context": [
+        "i found a restaurant, which is italian cuisine whwere we can have pizza and pasta.",
+        "ok then what about the other foods and what is the theme of the restaurant",
+        "there is nothing other than this, but the theme is not like italian theme."
+      ],
+      "context_features": [
+        "short_turn",
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "there is nothing other than this, but the theme is not like italian theme."
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "ok then what about the other foods and what is the theme of the restaurant",
+            "there is nothing other than this, but the theme is not like italian theme."
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "i found a restaurant, which is italian cuisine whwere we can have pizza and pasta.",
+            "ok then what about the other foods and what is the theme of the restaurant",
+            "there is nothing other than this, but the theme is not like italian theme."
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_012",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm1-train-3305",
+      "turn_id": 18,
+      "source_text": "No that is great! Thank you!",
+      "context": [
+        "I have you set up for an appointment at your closest Advanced Auto Parts at 9 AM tomorrow.",
+        "Great that is perfect for me.",
+        "Is there anything else I can do for you?"
+      ],
+      "context_features": [
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "Is there anything else I can do for you?"
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "Great that is perfect for me.",
+            "Is there anything else I can do for you?"
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "I have you set up for an appointment at your closest Advanced Auto Parts at 9 AM tomorrow.",
+            "Great that is perfect for me.",
+            "Is there anything else I can do for you?"
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_013",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm1-train-3583",
+      "turn_id": 4,
+      "source_text": "Ok, yes I was looking for a table for 4 upstairs in the jazz lounge.",
+      "context": [
+        "Ok, I have a few questions first. Where, what time and what kind of tables are you looking for?",
+        "My first choice is The Belvedere Inn here in Lancaster. Can you look up the address for me?",
+        "Yes, that's at 402 N Queen St, Lancaster, PA 17603"
+      ],
+      "context_features": [
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "Yes, that's at 402 N Queen St, Lancaster, PA 17603"
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "My first choice is The Belvedere Inn here in Lancaster. Can you look up the address for me?",
+            "Yes, that's at 402 N Queen St, Lancaster, PA 17603"
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "Ok, I have a few questions first. Where, what time and what kind of tables are you looking for?",
+            "My first choice is The Belvedere Inn here in Lancaster. Can you look up the address for me?",
+            "Yes, that's at 402 N Queen St, Lancaster, PA 17603"
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_014",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm1-train-4075",
+      "turn_id": 8,
+      "source_text": "They say $20 to 25.",
+      "context": [
+        "A personal ride, then? Or do you want an XL or a Lux?",
+        "The XL is at least $30, and it goes up from there. I don't think I need to spend that much.",
+        "How much is the regular Lyft?"
+      ],
+      "context_features": [
+        "pronoun",
+        "short_turn"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "How much is the regular Lyft?"
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "The XL is at least $30, and it goes up from there. I don't think I need to spend that much.",
+            "How much is the regular Lyft?"
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "A personal ride, then? Or do you want an XL or a Lux?",
+            "The XL is at least $30, and it goes up from there. I don't think I need to spend that much.",
+            "How much is the regular Lyft?"
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_015",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm1-train-4273",
+      "turn_id": 8,
+      "source_text": "While you're at it, check UberX rides as well.",
+      "context": [
+        "Sorry, boss. Just wanted to make sure.",
+        "Well... actually. How much is a Pool ride?",
+        "From Golden Gate Park to AT&T Park? Let me check."
+      ],
+      "context_features": [
+        "pronoun",
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "From Golden Gate Park to AT&T Park? Let me check."
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "Well... actually. How much is a Pool ride?",
+            "From Golden Gate Park to AT&T Park? Let me check."
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "Sorry, boss. Just wanted to make sure.",
+            "Well... actually. How much is a Pool ride?",
+            "From Golden Gate Park to AT&T Park? Let me check."
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_016",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm1-train-4829",
+      "turn_id": 14,
+      "source_text": "This is for two people, right?",
+      "context": [
+        "Yes, that is available.",
+        "Great. St. Elmo's and not Ruth's Chris, correct?",
+        "Yes, this is for St. Elmo's."
+      ],
+      "context_features": [
+        "contextual_question",
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "Yes, this is for St. Elmo's."
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "Great. St. Elmo's and not Ruth's Chris, correct?",
+            "Yes, this is for St. Elmo's."
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "Yes, that is available.",
+            "Great. St. Elmo's and not Ruth's Chris, correct?",
+            "Yes, this is for St. Elmo's."
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_017",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm1-train-4910",
+      "turn_id": 10,
+      "source_text": "A venti will do the trick.",
+      "context": [
+        "Are you okay with the whipped cream on top?",
+        "Oh yeah, please tell them extra whipped cream. I like my whipped cream!",
+        "What size would you like?"
+      ],
+      "context_features": [
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "What size would you like?"
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "Oh yeah, please tell them extra whipped cream. I like my whipped cream!",
+            "What size would you like?"
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "Are you okay with the whipped cream on top?",
+            "Oh yeah, please tell them extra whipped cream. I like my whipped cream!",
+            "What size would you like?"
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_018",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm1-train-5501",
+      "turn_id": 16,
+      "source_text": "What time is it anyway?",
+      "context": [
+        "Alright, I've got you for one large Pepperoni, mushrooms, green peppers and onions deep dish stuffed pizza from Giordano's.",
+        "I thought I wanted to schedule it for later but let's just do it for now.",
+        "Okay, I can do that."
+      ],
+      "context_features": [
+        "pronoun",
+        "short_turn",
+        "contextual_question",
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "Okay, I can do that."
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "I thought I wanted to schedule it for later but let's just do it for now.",
+            "Okay, I can do that."
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "Alright, I've got you for one large Pepperoni, mushrooms, green peppers and onions deep dish stuffed pizza from Giordano's.",
+            "I thought I wanted to schedule it for later but let's just do it for now.",
+            "Okay, I can do that."
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_019",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm1-train-5757",
+      "turn_id": 12,
+      "source_text": "Ok, I think I'd like to make a reservation for Totoraku instead",
+      "context": [
+        "Okay. Unfortunately there are currently no reservations available for 7",
+        "Okay, what about 8?",
+        "That is also unavailable."
+      ],
+      "context_features": [
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "That is also unavailable."
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "Okay, what about 8?",
+            "That is also unavailable."
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "Okay. Unfortunately there are currently no reservations available for 7",
+            "Okay, what about 8?",
+            "That is also unavailable."
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_020",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm1-train-5889",
+      "turn_id": 8,
+      "source_text": "No, I wanted to make reservations for Saturday.",
+      "context": [
+        "This should be no problem. What time would you like to make reservations for?",
+        "I would like to make reservations for 9:30 AM.",
+        "The only day that the restaurant opens that early is on Sunday. Would this day be ok for you?"
+      ],
+      "context_features": [
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "The only day that the restaurant opens that early is on Sunday. Would this day be ok for you?"
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "I would like to make reservations for 9:30 AM.",
+            "The only day that the restaurant opens that early is on Sunday. Would this day be ok for you?"
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "This should be no problem. What time would you like to make reservations for?",
+            "I would like to make reservations for 9:30 AM.",
+            "The only day that the restaurant opens that early is on Sunday. Would this day be ok for you?"
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_021",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm1-train-6046",
+      "turn_id": 14,
+      "source_text": "I guess that will have to do. Can you reserve that time for me please",
+      "context": [
+        "2012 Honda Civic, got it",
+        "do you think you can get me in there by 2pm this after, I really want to get this fixed ASAP before I leave on my road trip",
+        "unfortunately, there are no more appointments available today. There is a time slot open tomorrow morning at 830am, would that work"
+      ],
+      "context_features": [
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "unfortunately, there are no more appointments available today. There is a time slot open tomorrow morning at 830am, would that work"
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "do you think you can get me in there by 2pm this after, I really want to get this fixed ASAP before I leave on my road trip",
+            "unfortunately, there are no more appointments available today. There is a time slot open tomorrow morning at 830am, would that work"
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "2012 Honda Civic, got it",
+            "do you think you can get me in there by 2pm this after, I really want to get this fixed ASAP before I leave on my road trip",
+            "unfortunately, there are no more appointments available today. There is a time slot open tomorrow morning at 830am, would that work"
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_022",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm1-train-6933",
+      "turn_id": 21,
+      "source_text": "Oh yeah, I forgot about that. Alright, I got the dam. Thank you. I'm sorry I forgot about the phone number.",
+      "context": [
+        "tonight they will close at 10pm.",
+        "Perfect, that's all I needed to know. Thank you very much for your help.",
+        "here's the number in case you needed it. 9 1 6, 4 4 7, 4 0 4 0."
+      ],
+      "context_features": [
+        "discourse_connective",
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "here's the number in case you needed it. 9 1 6, 4 4 7, 4 0 4 0."
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "Perfect, that's all I needed to know. Thank you very much for your help.",
+            "here's the number in case you needed it. 9 1 6, 4 4 7, 4 0 4 0."
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "tonight they will close at 10pm.",
+            "Perfect, that's all I needed to know. Thank you very much for your help.",
+            "here's the number in case you needed it. 9 1 6, 4 4 7, 4 0 4 0."
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_023",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm1-train-9439",
+      "turn_id": 19,
+      "source_text": "Okay. Can you tell me the duration of the trip?",
+      "context": [
+        "correct, that is for uberx.",
+        "Okay, and I need to be picked up tonight at 9:00.",
+        "you got it. you're all set. your uberx is booked for tonight at 9pm."
+      ],
+      "context_features": [
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "you got it. you're all set. your uberx is booked for tonight at 9pm."
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "Okay, and I need to be picked up tonight at 9:00.",
+            "you got it. you're all set. your uberx is booked for tonight at 9pm."
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "correct, that is for uberx.",
+            "Okay, and I need to be picked up tonight at 9:00.",
+            "you got it. you're all set. your uberx is booked for tonight at 9pm."
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_024",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm1-train-9620",
+      "turn_id": 35,
+      "source_text": "Okay.",
+      "context": [
+        "awesome, take care.",
+        "Thanks. Not really.",
+        "let me check what's available for that day."
+      ],
+      "context_features": [
+        "short_turn",
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "let me check what's available for that day."
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "Thanks. Not really.",
+            "let me check what's available for that day."
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "awesome, take care.",
+            "Thanks. Not really.",
+            "let me check what's available for that day."
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_025",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm1-validation-1006",
+      "turn_id": 13,
+      "source_text": "Yes, right now, please. As soon as possible.",
+      "context": [
+        "oh, let me adjust the number of passengers.",
+        "Sounds good. Thank you.",
+        "for four people going from the golden gate bridge to lake merritt using a uber xl it will cost $57.58 and take about 35 minutes. should i book this for you right now?"
+      ],
+      "context_features": [
+        "discourse_connective",
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "for four people going from the golden gate bridge to lake merritt using a uber xl it will cost $57.58 and take about 35 minutes. should i book this for you right now?"
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "Sounds good. Thank you.",
+            "for four people going from the golden gate bridge to lake merritt using a uber xl it will cost $57.58 and take about 35 minutes. should i book this for you right now?"
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "oh, let me adjust the number of passengers.",
+            "Sounds good. Thank you.",
+            "for four people going from the golden gate bridge to lake merritt using a uber xl it will cost $57.58 and take about 35 minutes. should i book this for you right now?"
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_026",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm1-validation-1236",
+      "turn_id": 7,
+      "source_text": "Yes.",
+      "context": [
+        "ok, besides the food, what kind of restaurant would you like?",
+        "I'd like a big restaurant, fast service and a moderate price.",
+        "sure, give me a second while i search that for you. did you say you want italian food?"
+      ],
+      "context_features": [
+        "short_turn"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "sure, give me a second while i search that for you. did you say you want italian food?"
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "I'd like a big restaurant, fast service and a moderate price.",
+            "sure, give me a second while i search that for you. did you say you want italian food?"
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "ok, besides the food, what kind of restaurant would you like?",
+            "I'd like a big restaurant, fast service and a moderate price.",
+            "sure, give me a second while i search that for you. did you say you want italian food?"
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_027",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm1-validation-245",
+      "turn_id": 2,
+      "source_text": "I think I'll just do pepperoni and green peppers. Make sure you get the garlic butter parmesan crust, too.",
+      "context": [
+        "Hey, I'd like to order some pizza for lunch. Marco's sounds good.",
+        "Ok, I'll order for you. What do you want on it?"
+      ],
+      "context_features": [
+        "discourse_connective",
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "Ok, I'll order for you. What do you want on it?"
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "Hey, I'd like to order some pizza for lunch. Marco's sounds good.",
+            "Ok, I'll order for you. What do you want on it?"
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "Hey, I'd like to order some pizza for lunch. Marco's sounds good.",
+            "Ok, I'll order for you. What do you want on it?"
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_028",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm1-validation-441",
+      "turn_id": 4,
+      "source_text": "Yes.",
+      "context": [
+        "Would you like to book a table for two at Zio's?",
+        "Yes, book the table for 7:00 pm Friday night. Please ask for a table near the South window.",
+        "Would you like the 7:00 pm booking for a table at Zio's near the South window on Friday the 22nd?"
+      ],
+      "context_features": [
+        "short_turn",
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "Would you like the 7:00 pm booking for a table at Zio's near the South window on Friday the 22nd?"
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "Yes, book the table for 7:00 pm Friday night. Please ask for a table near the South window.",
+            "Would you like the 7:00 pm booking for a table at Zio's near the South window on Friday the 22nd?"
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "Would you like to book a table for two at Zio's?",
+            "Yes, book the table for 7:00 pm Friday night. Please ask for a table near the South window.",
+            "Would you like the 7:00 pm booking for a table at Zio's near the South window on Friday the 22nd?"
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_029",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm2-train-10184",
+      "turn_id": 11,
+      "source_text": "That'll be great.",
+      "context": [
+        "What is your price limit?",
+        "Well, I don't want to spend too much. I'd like to keep it under $100 if possible but I can go above that if that's not do able.",
+        "I can look for a place under $100."
+      ],
+      "context_features": [
+        "short_turn",
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "I can look for a place under $100."
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "Well, I don't want to spend too much. I'd like to keep it under $100 if possible but I can go above that if that's not do able.",
+            "I can look for a place under $100."
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "What is your price limit?",
+            "Well, I don't want to spend too much. I'd like to keep it under $100 if possible but I can go above that if that's not do able.",
+            "I can look for a place under $100."
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_030",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm2-train-10281",
+      "turn_id": 25,
+      "source_text": "The restaurant should be very calm and must be clean.",
+      "context": [
+        "What was that?",
+        "I would like to choose a friendly, calm atmosphere.",
+        "Okay."
+      ],
+      "context_features": [
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "Okay."
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "I would like to choose a friendly, calm atmosphere.",
+            "Okay."
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "What was that?",
+            "I would like to choose a friendly, calm atmosphere.",
+            "Okay."
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_031",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm2-train-10388",
+      "turn_id": 10,
+      "source_text": "Okay. How long is the drive from Santa Rosa, California to this restaurant?",
+      "context": [
+        "Yes, they do take reservations you can call them on (707) 634-6142.",
+        "Okay. What kind of seafood dishes do they serve?",
+        "They have Sweet Corn & Shrimp Risotto?"
+      ],
+      "context_features": [
+        "contextual_question",
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "They have Sweet Corn & Shrimp Risotto?"
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "Okay. What kind of seafood dishes do they serve?",
+            "They have Sweet Corn & Shrimp Risotto?"
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "Yes, they do take reservations you can call them on (707) 634-6142.",
+            "Okay. What kind of seafood dishes do they serve?",
+            "They have Sweet Corn & Shrimp Risotto?"
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_032",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm2-train-11097",
+      "turn_id": 10,
+      "source_text": "Awesome. I hope that you have a great day as well. Thank you.",
+      "context": [
+        "Two pitchers that are on the Colorado Rockies right now are John Gray, and Jeff Hoffman.",
+        "Okay, awesome. Some good players. Now, that's pretty much all the information I was looking for on the Rockies. You gave me some solid answers, so thank you.",
+        "Awesome, you're welcome, I hope you have a great day."
+      ],
+      "context_features": [
+        "discourse_connective",
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "Awesome, you're welcome, I hope you have a great day."
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "Okay, awesome. Some good players. Now, that's pretty much all the information I was looking for on the Rockies. You gave me some solid answers, so thank you.",
+            "Awesome, you're welcome, I hope you have a great day."
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "Two pitchers that are on the Colorado Rockies right now are John Gray, and Jeff Hoffman.",
+            "Okay, awesome. Some good players. Now, that's pretty much all the information I was looking for on the Rockies. You gave me some solid answers, so thank you.",
+            "Awesome, you're welcome, I hope you have a great day."
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_033",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm2-train-12476",
+      "turn_id": 7,
+      "source_text": "And can you tell me who is their goalkeeper?",
+      "context": [
+        "They are not playing right now.",
+        "Can you tell me who they played last?",
+        "Their last game played was on August 19th against Liverpool and the lost the game 1-0."
+      ],
+      "context_features": [
+        "pronoun",
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "Their last game played was on August 19th against Liverpool and the lost the game 1-0."
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "Can you tell me who they played last?",
+            "Their last game played was on August 19th against Liverpool and the lost the game 1-0."
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "They are not playing right now.",
+            "Can you tell me who they played last?",
+            "Their last game played was on August 19th against Liverpool and the lost the game 1-0."
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_034",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm2-train-13233",
+      "turn_id": 4,
+      "source_text": "Who did you say they play next?",
+      "context": [
+        "Hello! How can I help you? Chelsea is currently in third place with three wins and one loss.",
+        "Are they playing right now?",
+        "No, they play tomorrow at 11:45 a.m. vs Naadam Forest."
+      ],
+      "context_features": [
+        "pronoun",
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "No, they play tomorrow at 11:45 a.m. vs Naadam Forest."
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "Are they playing right now?",
+            "No, they play tomorrow at 11:45 a.m. vs Naadam Forest."
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "Hello! How can I help you? Chelsea is currently in third place with three wins and one loss.",
+            "Are they playing right now?",
+            "No, they play tomorrow at 11:45 a.m. vs Naadam Forest."
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_035",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm2-train-13505",
+      "turn_id": 9,
+      "source_text": "Okay. And, then who's in the first place in the Eastern Conference?",
+      "context": [
+        "They were not scheduled to play on June 1st.",
+        "Well, then who did they play on their last game?",
+        "On their last game they played against LA Galaxy."
+      ],
+      "context_features": [
+        "contextual_question",
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "On their last game they played against LA Galaxy."
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "Well, then who did they play on their last game?",
+            "On their last game they played against LA Galaxy."
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "They were not scheduled to play on June 1st.",
+            "Well, then who did they play on their last game?",
+            "On their last game they played against LA Galaxy."
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_036",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm2-train-2277",
+      "turn_id": 9,
+      "source_text": "Yes, that's correct.",
+      "context": [
+        "Is that it?",
+        "That's all I need.",
+        "Just to confirm, you would like to order one order of stuffed chicken medallions and one order of pork tenderloin abracadabra along with 2 iced teas?"
+      ],
+      "context_features": [
+        "short_turn",
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "Just to confirm, you would like to order one order of stuffed chicken medallions and one order of pork tenderloin abracadabra along with 2 iced teas?"
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "That's all I need.",
+            "Just to confirm, you would like to order one order of stuffed chicken medallions and one order of pork tenderloin abracadabra along with 2 iced teas?"
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "Is that it?",
+            "That's all I need.",
+            "Just to confirm, you would like to order one order of stuffed chicken medallions and one order of pork tenderloin abracadabra along with 2 iced teas?"
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_037",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm2-train-334",
+      "turn_id": 5,
+      "source_text": "From Miami to Amsterdam, please.",
+      "context": [
+        "Can you give me some specifications?",
+        "Yes, I'd like to leave this Sunday for the latest flights possible. I'd like to come back in 5 days. I'd like the cheapest, please and make sure it has WiFi.",
+        "From where you are departing and to where?"
+      ],
+      "context_features": [
+        "short_turn",
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "From where you are departing and to where?"
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "Yes, I'd like to leave this Sunday for the latest flights possible. I'd like to come back in 5 days. I'd like the cheapest, please and make sure it has WiFi.",
+            "From where you are departing and to where?"
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "Can you give me some specifications?",
+            "Yes, I'd like to leave this Sunday for the latest flights possible. I'd like to come back in 5 days. I'd like the cheapest, please and make sure it has WiFi.",
+            "From where you are departing and to where?"
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_038",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm2-train-5069",
+      "turn_id": 10,
+      "source_text": "Okay what is the distance to the location?",
+      "context": [
+        "Best movies ratings on Rotten Tomatoes at 74%.",
+        "Who is the main actor? Okay. What is the distance to the location?",
+        "Just a moment. Main actor is James McAvoy."
+      ],
+      "context_features": [
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "Just a moment. Main actor is James McAvoy."
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "Who is the main actor? Okay. What is the distance to the location?",
+            "Just a moment. Main actor is James McAvoy."
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "Best movies ratings on Rotten Tomatoes at 74%.",
+            "Who is the main actor? Okay. What is the distance to the location?",
+            "Just a moment. Main actor is James McAvoy."
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_039",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm2-train-5560",
+      "turn_id": 7,
+      "source_text": "Is The Hills Have Eyes on Hulu Plus?",
+      "context": [
+        "Okay, I can find you Wes Craven movie. Is there anything else you'd like me to search for?",
+        "No, that's about it.",
+        "Okay, here's a list of some Wes Craven movies, A Nightmare on Elm Street, Scream, The Hills Have Eyes and Scream 4."
+      ],
+      "context_features": [
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "Okay, here's a list of some Wes Craven movies, A Nightmare on Elm Street, Scream, The Hills Have Eyes and Scream 4."
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "No, that's about it.",
+            "Okay, here's a list of some Wes Craven movies, A Nightmare on Elm Street, Scream, The Hills Have Eyes and Scream 4."
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "Okay, I can find you Wes Craven movie. Is there anything else you'd like me to search for?",
+            "No, that's about it.",
+            "Okay, here's a list of some Wes Craven movies, A Nightmare on Elm Street, Scream, The Hills Have Eyes and Scream 4."
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_040",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm2-train-7119",
+      "turn_id": 21,
+      "source_text": "No, I think I'm good.",
+      "context": [
+        "Vallco Shopping Mall, 10123 N Wolfe Rd #3000, Cupertino, CA 95014.",
+        "Thank you so much.",
+        "Do you need anything else today?"
+      ],
+      "context_features": [
+        "short_turn",
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "Do you need anything else today?"
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "Thank you so much.",
+            "Do you need anything else today?"
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "Vallco Shopping Mall, 10123 N Wolfe Rd #3000, Cupertino, CA 95014.",
+            "Thank you so much.",
+            "Do you need anything else today?"
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_041",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm2-train-8177",
+      "turn_id": 5,
+      "source_text": "Okay, I don't want this. Can I get a song by a similar artist?",
+      "context": [
+        "Here's the song, Everybody Dies by J.Cole.",
+        "Okay, can I hear a song that has the same name by a different artist?",
+        "One second. Here's the song, Everybody Dies by Ayreon."
+      ],
+      "context_features": [
+        "discourse_connective",
+        "contextual_question",
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "One second. Here's the song, Everybody Dies by Ayreon."
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "Okay, can I hear a song that has the same name by a different artist?",
+            "One second. Here's the song, Everybody Dies by Ayreon."
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "Here's the song, Everybody Dies by J.Cole.",
+            "Okay, can I hear a song that has the same name by a different artist?",
+            "One second. Here's the song, Everybody Dies by Ayreon."
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_042",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm2-train-8432",
+      "turn_id": 16,
+      "source_text": "Okay. Okay, That's pretty good, Not so much like Janet Jackson but I like it anyway. Thank you.",
+      "context": [
+        "Let me find a song by Buju Banton.",
+        "Okay.",
+        "Here is the song called Untold Stories by Buju Banton."
+      ],
+      "context_features": [
+        "pronoun",
+        "discourse_connective",
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "Here is the song called Untold Stories by Buju Banton."
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "Okay.",
+            "Here is the song called Untold Stories by Buju Banton."
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "Let me find a song by Buju Banton.",
+            "Okay.",
+            "Here is the song called Untold Stories by Buju Banton."
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_043",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm2-train-8720",
+      "turn_id": 3,
+      "source_text": "I'm looking for an American food. Maybe like a new American or modern style American.",
+      "context": [
+        "How can I help you?",
+        "Hi. I'm looking to find a restaurant reservation for two people.",
+        "What kind of food would you like?"
+      ],
+      "context_features": [
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "What kind of food would you like?"
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "Hi. I'm looking to find a restaurant reservation for two people.",
+            "What kind of food would you like?"
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "How can I help you?",
+            "Hi. I'm looking to find a restaurant reservation for two people.",
+            "What kind of food would you like?"
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_044",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm2-train-8729",
+      "turn_id": 2,
+      "source_text": "I was planning to order it.",
+      "context": [
+        "Hi. Can you help me with the selection of food for dinner tonight?",
+        "Hi, How can I help you? Yes, sure I'll help you with that. Would you like to order it or cook at home, or you are planning to go out?"
+      ],
+      "context_features": [
+        "pronoun",
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "Hi, How can I help you? Yes, sure I'll help you with that. Would you like to order it or cook at home, or you are planning to go out?"
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "Hi. Can you help me with the selection of food for dinner tonight?",
+            "Hi, How can I help you? Yes, sure I'll help you with that. Would you like to order it or cook at home, or you are planning to go out?"
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "Hi. Can you help me with the selection of food for dinner tonight?",
+            "Hi, How can I help you? Yes, sure I'll help you with that. Would you like to order it or cook at home, or you are planning to go out?"
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_045",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm2-train-9207",
+      "turn_id": 7,
+      "source_text": "At least three stars but not too expensive.",
+      "context": [
+        "Okay, Chinese food. Do you have a price point?",
+        "Not too expensive but not cheap either.",
+        "And how about a rating preference?"
+      ],
+      "context_features": [
+        "discourse_connective",
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "And how about a rating preference?"
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "Not too expensive but not cheap either.",
+            "And how about a rating preference?"
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "Okay, Chinese food. Do you have a price point?",
+            "Not too expensive but not cheap either.",
+            "And how about a rating preference?"
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_046",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm2-validation-1633",
+      "turn_id": 10,
+      "source_text": "Who is in first place in the Eastern Conference?",
+      "context": [
+        "They don't play July 1st, their next game is July 5th.",
+        "Who do the New York Red Bulls play last?",
+        "Their last game was June 28th at the US Open Cup against Philadelphia where it was tied 1-1."
+      ],
+      "context_features": [
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "Their last game was June 28th at the US Open Cup against Philadelphia where it was tied 1-1."
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "Who do the New York Red Bulls play last?",
+            "Their last game was June 28th at the US Open Cup against Philadelphia where it was tied 1-1."
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "They don't play July 1st, their next game is July 5th.",
+            "Who do the New York Red Bulls play last?",
+            "Their last game was June 28th at the US Open Cup against Philadelphia where it was tied 1-1."
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_047",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm2-validation-226",
+      "turn_id": 4,
+      "source_text": "Yes.",
+      "context": [
+        "Hi, there. I think you said you need to book a flight from Miami to Paris.",
+        "Yes, round trip.",
+        "Round trip from Miami, Florida to Paris, France."
+      ],
+      "context_features": [
+        "short_turn",
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "Round trip from Miami, Florida to Paris, France."
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "Yes, round trip.",
+            "Round trip from Miami, Florida to Paris, France."
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "Hi, there. I think you said you need to book a flight from Miami to Paris.",
+            "Yes, round trip.",
+            "Round trip from Miami, Florida to Paris, France."
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_048",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm2-validation-478",
+      "turn_id": 3,
+      "source_text": "Sure. I'd like to find a hotel for my son.",
+      "context": [
+        "Hi. How can I help you?",
+        "Hello. I like to find a hotel for my summer vacation.",
+        "I'm getting a lot of background noise, can you lower it?"
+      ],
+      "context_features": [
+        "discourse_connective",
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "I'm getting a lot of background noise, can you lower it?"
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "Hello. I like to find a hotel for my summer vacation.",
+            "I'm getting a lot of background noise, can you lower it?"
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "Hi. How can I help you?",
+            "Hello. I like to find a hotel for my summer vacation.",
+            "I'm getting a lot of background noise, can you lower it?"
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "val_taskmaster_049",
+      "dataset": "TASKMASTER",
+      "conversation_id": "tm2-validation-492",
+      "turn_id": 3,
+      "source_text": "I need to see about a place, probably in February of 2017. It needs to be something upscale, something really nice. I got family coming with me. Probably large style contemporary kind of thing, just you know over in all really nice looking.",
+      "context": [
+        "Hello, how can I help you?",
+        "I like help finding a hotel in Park City, Utah, please.",
+        "Okay and what are your requirements?"
+      ],
+      "context_features": [
+        "pronoun",
+        "discourse_connective",
+        "entity_coreference"
+      ],
+      "translation_variants": {
+        "no_context": {
+          "translation": null,
+          "context_used": []
+        },
+        "context_1": {
+          "translation": null,
+          "context_used": [
+            "Okay and what are your requirements?"
+          ]
+        },
+        "context_2": {
+          "translation": null,
+          "context_used": [
+            "I like help finding a hotel in Park City, Utah, please.",
+            "Okay and what are your requirements?"
+          ]
+        },
+        "context_3": {
+          "translation": null,
+          "context_used": [
+            "Hello, how can I help you?",
+            "I like help finding a hotel in Park City, Utah, please.",
+            "Okay and what are your requirements?"
+          ]
+        }
+      }
+    }
+  ]
+}
